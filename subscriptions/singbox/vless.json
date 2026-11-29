@@ -89,11 +89,11 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 45",
-                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 46",
-                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 47",
                 "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 48",
-                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49"
+                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 49",
+                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 50",
+                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 51",
+                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 52"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -101,11 +101,11 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 45",
-                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 46",
-                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 47",
                 "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 48",
-                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49"
+                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 49",
+                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 50",
+                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 51",
+                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 52"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -117,7 +117,7 @@
             "type": "direct"
         },
         {
-            "tag": "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 45",
+            "tag": "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 48",
             "type": "vless",
             "server": "panel.jeprost.ir",
             "server_port": 443,
@@ -140,7 +140,7 @@
             }
         },
         {
-            "tag": "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 46",
+            "tag": "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 49",
             "type": "vless",
             "server": "panel.jeprost.ir",
             "server_port": 443,
@@ -163,7 +163,7 @@
             }
         },
         {
-            "tag": "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 47",
+            "tag": "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 50",
             "type": "vless",
             "server": "panel.jeprost.ir",
             "server_port": 443,
@@ -186,7 +186,7 @@
             }
         },
         {
-            "tag": "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 48",
+            "tag": "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 51",
             "type": "vless",
             "server": "panel.jeprost.ir",
             "server_port": 443,
@@ -209,7 +209,7 @@
             }
         },
         {
-            "tag": "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49",
+            "tag": "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 52",
             "type": "vless",
             "server": "104.21.62.113",
             "server_port": 8443,
