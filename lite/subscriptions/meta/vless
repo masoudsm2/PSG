@@ -23,7 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"❔ XX | 🟢 | vless | @NamiraConfigs | 52","type":"vless","server":"104.21.62.113","port":8443,"uuid":"cbfdab46-e183-4cc3-bab9-df954c8c601e","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"cdn.memegift.ir","ws-opts":{"path":"/vless-ws","headers":{"Host":"cdn.memegift.ir"}}}
+  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 53","type":"vless","server":"static.104.7.18.78.clients.your-server.de","port":8443,"uuid":"82bc1c4a-a2ab-411b-8751-edb15566f3bc","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"static.122.183.105.178.clients.your-server.de","flow":"xtls-rprx-vision"}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +37,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '❔ XX | 🟢 | vless | @NamiraConfigs | 52'
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 53'
 
   - name: 🌍 Global Media
     type: select

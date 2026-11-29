@@ -23,10 +23,8 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 48","type":"vless","server":"panel.jeprost.ir","port":443,"uuid":"b1cdf3e3-41bc-4726-abe2-ae03fe0c7a3f","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.cloudflare.com","reality-opts":{"public-key":"OxB8GilVtbKilKbaux4Ps04HYtRBHPUHHVaomrQjECg","short-id":"0ef886b5e078"}}
-  - {"name":"🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 49","type":"vless","server":"panel.jeprost.ir","port":443,"uuid":"a0ae0845-d4f5-483c-b321-00ce501bfae4","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.cloudflare.com","reality-opts":{"public-key":"OxB8GilVtbKilKbaux4Ps04HYtRBHPUHHVaomrQjECg","short-id":"abcbd7"}}
-  - {"name":"🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 50","type":"vless","server":"panel.jeprost.ir","port":443,"uuid":"b294d626-139a-4094-b034-293a4e38ae83","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.cloudflare.com","reality-opts":{"public-key":"OxB8GilVtbKilKbaux4Ps04HYtRBHPUHHVaomrQjECg","short-id":"0ef886b5e078"}}
-  - {"name":"🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 51","type":"vless","server":"panel.jeprost.ir","port":443,"uuid":"d8c4241c-7428-46f9-a3d9-38cf6dd22b76","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.cloudflare.com","reality-opts":{"public-key":"OxB8GilVtbKilKbaux4Ps04HYtRBHPUHHVaomrQjECg","short-id":"3816"}}
+  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49","type":"vless","server":"de-tcp-05.maxleshax.icu","port":443,"uuid":"801f28d7-36e6-4579-a272-05b4288fda70","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"m6.mincreaft.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"xyyy7IyhUG4jkCr_MSoQoGpKpliaT_vWuDpXOf4KFiE"}}
+  - {"name":"🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 51","type":"vless","server":"ne2.zovpn.pro","port":443,"uuid":"f87c8862-6937-44b7-8ce2-13052c9d9b61","tls":true,"network":"xhttp","client-fingerprint":"chrome","udp":true,"servername":"ne2.zovpn.pro","reality-opts":{"public-key":"ucleuGPWvBGG_8cIjDdymbz6IBpFb052qfITM9EXA3k","short-id":"4be3b5e3"}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -40,10 +38,8 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 48'
-      - '🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 49'
-      - '🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 50'
-      - '🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 51'
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 51'
 
   - name: 🌍 Global Media
     type: select

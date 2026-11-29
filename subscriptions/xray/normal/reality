@@ -3,7 +3,5 @@
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 #support-url: https://t.me/yebekhe
 #profile-web-page-url: https://github.com/itsyebekhe/PSG
-vless://b1cdf3e3-41bc-4726-abe2-ae03fe0c7a3f@panel.jeprost.ir:443?security=reality&sni=www.cloudflare.com&fp=chrome&pbk=OxB8GilVtbKilKbaux4Ps04HYtRBHPUHHVaomrQjECg&sid=0ef886b5e078#🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 48
-vless://a0ae0845-d4f5-483c-b321-00ce501bfae4@panel.jeprost.ir:443?security=reality&sni=www.cloudflare.com&fp=chrome&pbk=OxB8GilVtbKilKbaux4Ps04HYtRBHPUHHVaomrQjECg&sid=abcbd7#🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 49
-vless://b294d626-139a-4094-b034-293a4e38ae83@panel.jeprost.ir:443?security=reality&sni=www.cloudflare.com&fp=chrome&pbk=OxB8GilVtbKilKbaux4Ps04HYtRBHPUHHVaomrQjECg&sid=0ef886b5e078#🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 50
-vless://d8c4241c-7428-46f9-a3d9-38cf6dd22b76@panel.jeprost.ir:443?security=reality&sni=www.cloudflare.com&fp=chrome&pbk=OxB8GilVtbKilKbaux4Ps04HYtRBHPUHHVaomrQjECg&sid=3816#🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 51
+vless://801f28d7-36e6-4579-a272-05b4288fda70@de-tcp-05.maxleshax.icu:443?security=reality&pbk=xyyy7IyhUG4jkCr_MSoQoGpKpliaT_vWuDpXOf4KFiE&fp=firefox&flow=xtls-rprx-vision&sni=m6.mincreaft.com#🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49
+vless://f87c8862-6937-44b7-8ce2-13052c9d9b61@ne2.zovpn.pro:443?mode=auto&path=/germany-xhttp&security=reality&extra={"xmux":{"cMaxReuseTimes":0,"maxConcurrency":"16-32","maxConnections":0,"hKeepAlivePeriod":0,"hMaxRequestTimes":"600-900","hMaxReusableSecs":"1800-3000"},"headers":{},"noGRPCHeader":false,"xPaddingBytes":"100-1000","scMaxEachPostBytes":1000000,"scMinPostsIntervalMs":30,"scStreamUpServerSecs":"20-80"}&pbk=ucleuGPWvBGG_8cIjDdymbz6IBpFb052qfITM9EXA3k&fp=chrome&type=xhttp&sni=ne2.zovpn.pro&sid=4be3b5e3#🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 51

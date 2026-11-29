@@ -89,8 +89,7 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇸🇨 SC | 🟢 | vless | @NamiraConfigs | 46",
-                "🇸🇨 SC | 🟢 | vless | @NamiraConfigs | 49"
+                "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 51"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -98,8 +97,7 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇸🇨 SC | 🟢 | vless | @NamiraConfigs | 46",
-                "🇸🇨 SC | 🟢 | vless | @NamiraConfigs | 49"
+                "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 51"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -111,38 +109,25 @@
             "type": "direct"
         },
         {
-            "tag": "🇸🇨 SC | 🟢 | vless | @NamiraConfigs | 46",
+            "tag": "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 51",
             "type": "vless",
-            "server": "api.ferrin.uk",
+            "server": "ne2.zovpn.pro",
             "server_port": 443,
-            "uuid": "7d1a74fd-8a38-4a29-863f-5da53a9e557e",
-            "flow": "",
+            "uuid": "f87c8862-6937-44b7-8ce2-13052c9d9b61",
+            "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "7d1a74fd.ferrin.uk",
+                "server_name": "ne2.zovpn.pro",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
                     "fingerprint": "chrome"
-                }
-            }
-        },
-        {
-            "tag": "🇸🇨 SC | 🟢 | vless | @NamiraConfigs | 49",
-            "type": "vless",
-            "server": "api.ferrin.uk",
-            "server_port": 443,
-            "uuid": "7d1a74fd-8a38-4a29-863f-5da53a9e557e",
-            "flow": "",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "7d1a74fd.ferrin.uk",
-                "insecure": true,
-                "utls": {
+                },
+                "reality": {
                     "enabled": true,
-                    "fingerprint": "chrome"
+                    "public_key": "ucleuGPWvBGG_8cIjDdymbz6IBpFb052qfITM9EXA3k",
+                    "short_id": "4be3b5e3"
                 }
             }
         }

@@ -89,11 +89,11 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 48",
-                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 49",
-                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 50",
-                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 51",
-                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 52"
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49",
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50",
+                "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 51",
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 53",
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 52"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -101,11 +101,11 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 48",
-                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 49",
-                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 50",
-                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 51",
-                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 52"
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49",
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50",
+                "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 51",
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 53",
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 52"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -117,108 +117,98 @@
             "type": "direct"
         },
         {
-            "tag": "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 48",
+            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49",
             "type": "vless",
-            "server": "panel.jeprost.ir",
+            "server": "de-tcp-05.maxleshax.icu",
             "server_port": 443,
-            "uuid": "b1cdf3e3-41bc-4726-abe2-ae03fe0c7a3f",
+            "uuid": "801f28d7-36e6-4579-a272-05b4288fda70",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "www.cloudflare.com",
+                "server_name": "m6.mincreaft.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "chrome"
+                    "fingerprint": "firefox"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "OxB8GilVtbKilKbaux4Ps04HYtRBHPUHHVaomrQjECg",
-                    "short_id": "0ef886b5e078"
+                    "public_key": "xyyy7IyhUG4jkCr_MSoQoGpKpliaT_vWuDpXOf4KFiE",
+                    "short_id": ""
                 }
             }
         },
         {
-            "tag": "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 49",
+            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50",
             "type": "vless",
-            "server": "panel.jeprost.ir",
-            "server_port": 443,
-            "uuid": "a0ae0845-d4f5-483c-b321-00ce501bfae4",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "www.cloudflare.com",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "OxB8GilVtbKilKbaux4Ps04HYtRBHPUHHVaomrQjECg",
-                    "short_id": "abcbd7"
-                }
-            }
-        },
-        {
-            "tag": "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 50",
-            "type": "vless",
-            "server": "panel.jeprost.ir",
-            "server_port": 443,
-            "uuid": "b294d626-139a-4094-b034-293a4e38ae83",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "www.cloudflare.com",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "OxB8GilVtbKilKbaux4Ps04HYtRBHPUHHVaomrQjECg",
-                    "short_id": "0ef886b5e078"
-                }
-            }
-        },
-        {
-            "tag": "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 51",
-            "type": "vless",
-            "server": "panel.jeprost.ir",
-            "server_port": 443,
-            "uuid": "d8c4241c-7428-46f9-a3d9-38cf6dd22b76",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "www.cloudflare.com",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "OxB8GilVtbKilKbaux4Ps04HYtRBHPUHHVaomrQjECg",
-                    "short_id": "3816"
-                }
-            }
-        },
-        {
-            "tag": "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 52",
-            "type": "vless",
-            "server": "104.21.62.113",
+            "server": "static.152.3.18.78.clients.your-server.de",
             "server_port": 8443,
-            "uuid": "cbfdab46-e183-4cc3-bab9-df954c8c601e",
+            "uuid": "82bc1c4a-a2ab-411b-8751-edb15566f3bc",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "static.107.217.233.167.clients.your-server.de",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                }
+            }
+        },
+        {
+            "tag": "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 51",
+            "type": "vless",
+            "server": "ne2.zovpn.pro",
+            "server_port": 443,
+            "uuid": "f87c8862-6937-44b7-8ce2-13052c9d9b61",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "ne2.zovpn.pro",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "ucleuGPWvBGG_8cIjDdymbz6IBpFb052qfITM9EXA3k",
+                    "short_id": "4be3b5e3"
+                }
+            }
+        },
+        {
+            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 53",
+            "type": "vless",
+            "server": "static.104.7.18.78.clients.your-server.de",
+            "server_port": 8443,
+            "uuid": "82bc1c4a-a2ab-411b-8751-edb15566f3bc",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "static.122.183.105.178.clients.your-server.de",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                }
+            }
+        },
+        {
+            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 52",
+            "type": "vless",
+            "server": "18.64.16.26",
+            "server_port": 443,
+            "uuid": "c24cfe3a-e0f2-4138-b525-54615417df26",
             "flow": "",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "cdn.memegift.ir",
+                "server_name": "d38jfrf4cbzjhw.cloudfront.net",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -227,9 +217,9 @@
             },
             "transport": {
                 "type": "ws",
-                "path": "/vless-ws",
+                "path": "/wss?ed=2048",
                 "headers": {
-                    "Host": "cdn.memegift.ir"
+                    "Host": "d38jfrf4cbzjhw.cloudfront.net"
                 }
             }
         }
