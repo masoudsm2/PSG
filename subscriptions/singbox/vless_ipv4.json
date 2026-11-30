@@ -89,7 +89,8 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 52"
+                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 52",
+                "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 55"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -97,7 +98,8 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 52"
+                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 52",
+                "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 55"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -109,16 +111,16 @@
             "type": "direct"
         },
         {
-            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 52",
+            "tag": "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 52",
             "type": "vless",
-            "server": "18.64.16.26",
-            "server_port": 443,
-            "uuid": "c24cfe3a-e0f2-4138-b525-54615417df26",
+            "server": "141.101.115.1",
+            "server_port": 8443,
+            "uuid": "027076da-bc18-4782-9bd0-507d0c02710f",
             "flow": "",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "d38jfrf4cbzjhw.cloudfront.net",
+                "server_name": "cf-config-panel.sukot.workers.dev",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -127,9 +129,32 @@
             },
             "transport": {
                 "type": "ws",
-                "path": "/wss?ed=2048",
+                "path": "/?ed=2048",
                 "headers": {
-                    "Host": "d38jfrf4cbzjhw.cloudfront.net"
+                    "Host": "cf-config-panel.sukot.workers.dev"
+                }
+            }
+        },
+        {
+            "tag": "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 55",
+            "type": "vless",
+            "server": "213.183.61.3",
+            "server_port": 443,
+            "uuid": "5c9c01b2-91dd-44d9-90de-318e9c94308d",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "addons.mozilla.org",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "edge"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "fRlMN6pm9Lh15w9jRZAmTWlScyx2bzTDu00D8UFKUio",
+                    "short_id": "ba4f3f60"
                 }
             }
         }
