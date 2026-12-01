@@ -89,7 +89,8 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇸🇪 SE | 🟢 | vless | @NamiraConfigs | 52"
+                "🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 46",
+                "Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=reality&pbk=dwm3txTXqVMMtuDHn1ayfHkFpcqgeyuw0x-oh4F_q3E&host=www.marktplaats.nl&type=xhttp&sni=www.marktplaats.nl&sid=1940e849#🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 49"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -97,7 +98,8 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇸🇪 SE | 🟢 | vless | @NamiraConfigs | 52"
+                "🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 46",
+                "Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=reality&pbk=dwm3txTXqVMMtuDHn1ayfHkFpcqgeyuw0x-oh4F_q3E&host=www.marktplaats.nl&type=xhttp&sni=www.marktplaats.nl&sid=1940e849#🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 49"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -109,27 +111,36 @@
             "type": "direct"
         },
         {
-            "tag": "🇸🇪 SE | 🟢 | vless | @NamiraConfigs | 52",
+            "tag": "🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 46",
             "type": "vless",
-            "server": "187.54.12.146",
-            "server_port": 10455,
-            "uuid": "d27390ea-4177-4ee3-a3fe-2cf513f33f7d",
+            "server": "77.83.246.186",
+            "server_port": 8443,
+            "uuid": "b58564f3-bcc4-4af9-8a47-7ad8039cba93",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "addons.mozilla.org",
+                "server_name": "www.wp.pl",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "firefox"
+                    "fingerprint": null
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "NoLIbCssob6T9HvprXBoNoYsZyDN650OViyAMePwp1c",
-                    "short_id": "54cd1667f48828f9"
+                    "public_key": "YAxh7v14w1gRRXzZvTc-T3ESfrWLVOWgsCtEmKOL4x0",
+                    "short_id": "764410aa"
                 }
             }
+        },
+        {
+            "tag": "Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=reality&pbk=dwm3txTXqVMMtuDHn1ayfHkFpcqgeyuw0x-oh4F_q3E&host=www.marktplaats.nl&type=xhttp&sni=www.marktplaats.nl&sid=1940e849#🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 49",
+            "type": "vless",
+            "server": "37.16.74.45",
+            "server_port": 8443,
+            "uuid": "b58564f3-bcc4-4af9-8a47-7ad8039cba93",
+            "flow": "",
+            "packet_encoding": "xudp"
         }
     ],
     "route": {

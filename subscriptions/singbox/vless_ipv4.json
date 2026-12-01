@@ -89,7 +89,11 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 47"
+                "🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 46",
+                "🇳🇿 NZ | 🟢 | vless | @NamiraConfigs | 47",
+                "🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 48",
+                "Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=reality&pbk=dwm3txTXqVMMtuDHn1ayfHkFpcqgeyuw0x-oh4F_q3E&host=www.marktplaats.nl&type=xhttp&sni=www.marktplaats.nl&sid=1940e849#🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 49",
+                "🇰🇿 KZ | 🟢 | vless | @NamiraConfigs | 50"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -97,7 +101,11 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 47"
+                "🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 46",
+                "🇳🇿 NZ | 🟢 | vless | @NamiraConfigs | 47",
+                "🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 48",
+                "Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=reality&pbk=dwm3txTXqVMMtuDHn1ayfHkFpcqgeyuw0x-oh4F_q3E&host=www.marktplaats.nl&type=xhttp&sni=www.marktplaats.nl&sid=1940e849#🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 49",
+                "🇰🇿 KZ | 🟢 | vless | @NamiraConfigs | 50"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -109,16 +117,64 @@
             "type": "direct"
         },
         {
-            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 47",
+            "tag": "🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 46",
             "type": "vless",
-            "server": "181.214.99.35",
-            "server_port": 6789,
-            "uuid": "4748fc40-2026-4d6a-a64d-5dba4f7f6ef8",
+            "server": "77.83.246.186",
+            "server_port": 8443,
+            "uuid": "b58564f3-bcc4-4af9-8a47-7ad8039cba93",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "orvexe.app",
+                "server_name": "www.wp.pl",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": null
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "YAxh7v14w1gRRXzZvTc-T3ESfrWLVOWgsCtEmKOL4x0",
+                    "short_id": "764410aa"
+                }
+            }
+        },
+        {
+            "tag": "🇳🇿 NZ | 🟢 | vless | @NamiraConfigs | 47",
+            "type": "vless",
+            "server": "202.37.33.80",
+            "server_port": 443,
+            "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227",
+            "flow": "",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "freeceshi6.frii.site",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                }
+            },
+            "transport": {
+                "type": "ws",
+                "path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
+                "headers": {
+                    "Host": "freeceshi6.frii.site"
+                }
+            }
+        },
+        {
+            "tag": "🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 48",
+            "type": "vless",
+            "server": "107.181.155.27",
+            "server_port": 2020,
+            "uuid": "cef83486-03f3-439c-b7d1-41342ca56045",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "app.stiga.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -126,8 +182,40 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "45XSrBkQt7S1y2XaD51M3dmF4MjBfIrg5vF-56EeeEw",
-                    "short_id": ""
+                    "public_key": "Yi-gnPXSPlKZ1CJMHjYweHtosyU_ZlW2d6iWjVmieC8",
+                    "short_id": "8ccab9d5e561c34d"
+                }
+            }
+        },
+        {
+            "tag": "Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=reality&pbk=dwm3txTXqVMMtuDHn1ayfHkFpcqgeyuw0x-oh4F_q3E&host=www.marktplaats.nl&type=xhttp&sni=www.marktplaats.nl&sid=1940e849#🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 49",
+            "type": "vless",
+            "server": "37.16.74.45",
+            "server_port": 8443,
+            "uuid": "b58564f3-bcc4-4af9-8a47-7ad8039cba93",
+            "flow": "",
+            "packet_encoding": "xudp"
+        },
+        {
+            "tag": "🇰🇿 KZ | 🟢 | vless | @NamiraConfigs | 50",
+            "type": "vless",
+            "server": "5.180.27.134",
+            "server_port": 443,
+            "uuid": "fa906181-5d9b-4ff6-8a81-e6148ce4ece7",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "kz.koteika3528.dev",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "qljbddkyGqBkkOnPdvgw4s6HX_iyEUB2qesNM1qiFg0",
+                    "short_id": "36f3c7"
                 }
             }
         }
