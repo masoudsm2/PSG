@@ -89,7 +89,8 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 56"
+                "🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 48",
+                "🇪🇪 EE | 🟢 | vless | @NamiraConfigs | 51"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -97,7 +98,8 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 56"
+                "🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 48",
+                "🇪🇪 EE | 🟢 | vless | @NamiraConfigs | 51"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -109,16 +111,16 @@
             "type": "direct"
         },
         {
-            "tag": "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 56",
+            "tag": "🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 48",
             "type": "vless",
-            "server": "153.52.155.139",
-            "server_port": 8459,
-            "uuid": "1466443a-f581-4df6-869b-8c6b4e07cff0",
+            "server": "77.83.247.149",
+            "server_port": 443,
+            "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "nl-edge.airlinesvpn.com",
+                "server_name": "www.cloudflare.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -126,8 +128,31 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "mTSn98b4yZG3im3ITn-kNLPbT8ljc9ILvAqiT4jyKXk",
-                    "short_id": "0f0e381ec0c4690d"
+                    "public_key": "RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA",
+                    "short_id": "1b430b2d"
+                }
+            }
+        },
+        {
+            "tag": "🇪🇪 EE | 🟢 | vless | @NamiraConfigs | 51",
+            "type": "vless",
+            "server": "141.0.187.7",
+            "server_port": 11443,
+            "uuid": "df198807-16c0-4ad9-b6e5-db6e97f42b03",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "141.0.187.6",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "945vNebBQgPKkgABK0nHHRh35q3gVrmaUbShAVBRSWg",
+                    "short_id": "21bb339df984afbd"
                 }
             }
         }
