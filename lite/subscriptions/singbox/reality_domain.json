@@ -89,7 +89,7 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 51"
+                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 55"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -97,7 +97,7 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 51"
+                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 55"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -109,16 +109,16 @@
             "type": "direct"
         },
         {
-            "tag": "🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 51",
+            "tag": "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 55",
             "type": "vless",
-            "server": "poland.mmdaqaorg.xyz",
-            "server_port": 2052,
-            "uuid": "f8c7f023-a83a-477d-8370-bc1fe1028cf1",
+            "server": "panel.jeprost.ir",
+            "server_port": 2083,
+            "uuid": "b6464806-0867-426e-862b-3b86007ce2f5",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "microsoft.com",
+                "server_name": "www.samsung.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -126,8 +126,8 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "4sRhxjIQidAwf3o25JROTc47G4NIrrLXyRsCxdPsYl0",
-                    "short_id": "8d1501"
+                    "public_key": "llKlcNb9vVsBclt6U2Q9hhTln9jYZGuqW9-fM3s7yX8",
+                    "short_id": "f2bba7dc63ccbfee"
                 }
             }
         }

@@ -23,7 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"🇺🇸 US | 🟢 | vless | @NamiraConfigs | 56","type":"vless","server":"153.52.155.139","port":8459,"uuid":"1466443a-f581-4df6-869b-8c6b4e07cff0","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"nl-edge.airlinesvpn.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"mTSn98b4yZG3im3ITn-kNLPbT8ljc9ILvAqiT4jyKXk","short-id":"0f0e381ec0c4690d"}}
+  - {"name":"🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 55","type":"vless","server":"panel.jeprost.ir","port":2083,"uuid":"b6464806-0867-426e-862b-3b86007ce2f5","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.samsung.com","reality-opts":{"public-key":"llKlcNb9vVsBclt6U2Q9hhTln9jYZGuqW9-fM3s7yX8","short-id":"f2bba7dc63ccbfee"}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +37,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 56'
+      - '🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 55'
 
   - name: 🌍 Global Media
     type: select

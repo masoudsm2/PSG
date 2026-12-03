@@ -89,8 +89,7 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 48",
-                "🇪🇪 EE | 🟢 | vless | @NamiraConfigs | 51"
+                "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 54"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -98,8 +97,7 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 48",
-                "🇪🇪 EE | 🟢 | vless | @NamiraConfigs | 51"
+                "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 54"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -111,48 +109,25 @@
             "type": "direct"
         },
         {
-            "tag": "🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 48",
+            "tag": "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 54",
             "type": "vless",
-            "server": "77.83.247.149",
+            "server": "31.77.9.90",
             "server_port": 443,
-            "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
+            "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "www.cloudflare.com",
+                "server_name": "lesson134.schoolpizorbz.xyz",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "firefox"
+                    "fingerprint": null
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA",
-                    "short_id": "1b430b2d"
-                }
-            }
-        },
-        {
-            "tag": "🇪🇪 EE | 🟢 | vless | @NamiraConfigs | 51",
-            "type": "vless",
-            "server": "141.0.187.7",
-            "server_port": 11443,
-            "uuid": "df198807-16c0-4ad9-b6e5-db6e97f42b03",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "141.0.187.6",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "945vNebBQgPKkgABK0nHHRh35q3gVrmaUbShAVBRSWg",
-                    "short_id": "21bb339df984afbd"
+                    "public_key": "jsP0g9RSeZmiSu7u9uIJ2D8RLi0yAzz8AlZNte9SOkk",
+                    "short_id": "d115b28714b7f1c6"
                 }
             }
         }

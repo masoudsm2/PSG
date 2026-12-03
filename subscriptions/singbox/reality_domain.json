@@ -89,8 +89,8 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49",
-                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 50"
+                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 51",
+                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 55"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -98,8 +98,8 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49",
-                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 50"
+                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 51",
+                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 55"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -111,34 +111,11 @@
             "type": "direct"
         },
         {
-            "tag": "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49",
-            "type": "vless",
-            "server": "coughed-gongs.freevideochats.org",
-            "server_port": 443,
-            "uuid": "1afb3cdb-046a-42f4-8996-530803920125",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "worldoftanks.com",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM",
-                    "short_id": ""
-                }
-            }
-        },
-        {
-            "tag": "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 50",
+            "tag": "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 51",
             "type": "vless",
             "server": "panel.jeprost.ir",
             "server_port": 2083,
-            "uuid": "b98cfc0a-4ca5-41e3-b777-884394ce116b",
+            "uuid": "7099415d-0216-427c-b876-f90fb15c7763",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
@@ -152,7 +129,30 @@
                 "reality": {
                     "enabled": true,
                     "public_key": "llKlcNb9vVsBclt6U2Q9hhTln9jYZGuqW9-fM3s7yX8",
-                    "short_id": "aa1d1ed72c"
+                    "short_id": "24d489f3"
+                }
+            }
+        },
+        {
+            "tag": "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 55",
+            "type": "vless",
+            "server": "panel.jeprost.ir",
+            "server_port": 2083,
+            "uuid": "b6464806-0867-426e-862b-3b86007ce2f5",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "www.samsung.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "llKlcNb9vVsBclt6U2Q9hhTln9jYZGuqW9-fM3s7yX8",
+                    "short_id": "f2bba7dc63ccbfee"
                 }
             }
         }
