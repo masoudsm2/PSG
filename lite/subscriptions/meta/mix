@@ -23,7 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"❔ XX | 🟢 | vless | @NamiraConfigs | 51","type":"vless","server":"vme.kandochii.ir","port":11899,"uuid":"e7f97a40-74eb-418e-8410-41baf0a2ca1d","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"vme.kandochii.ir","flow":"xtls-rprx-vision"}
+  - {"name":"❔ XX | 🟢 | trojan | @NamiraConfigs | 49","type":"trojan","server":"panel.jeprost.ir","port":2097,"password":"db649992e6c646be962597d0c3ac980f","skip-cert-verify":false}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +37,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '❔ XX | 🟢 | vless | @NamiraConfigs | 51'
+      - '❔ XX | 🟢 | trojan | @NamiraConfigs | 49'
 
   - name: 🌍 Global Media
     type: select
