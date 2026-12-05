@@ -3,6 +3,6 @@
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 #support-url: https://t.me/yebekhe
 #profile-web-page-url: https://github.com/itsyebekhe/PSG
-vless://8fc082ef-787a-4413-9052-35f69f40a325@5e20f9103865.xirzema.ir:3081?encryption=mlkem768x25519plus.native.0rtt._8XpiKxeVj0J_QMkqalyPQL__1_5SDRoxBlZ4P4e83s&security=reality&sni=developer.nvidia.com&fp=chrome&pbk=CjdcfnYSPCOb9mxMIUtsaZ2BUeIYGkaReY_QI95D-1k&sid=6ef50b876ee477a1#🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 47
-vless://8fc082ef-787a-4413-9052-35f69f40a325@5e20f9103865.xirzema.ir:3081?encryption=mlkem768x25519plus.native.0rtt._8XpiKxeVj0J_QMkqalyPQL__1_5SDRoxBlZ4P4e83s&security=reality&sni=connect.microsoft.com&fp=chrome&pbk=CjdcfnYSPCOb9mxMIUtsaZ2BUeIYGkaReY_QI95D-1k&sid=18a7a405d1ea5ecc#🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48
-vless://c9c0a897-3a9a-461d-9185-50654ed88180@pub.plumstatic.com:443?type=ws&path=/ws&security=tls&sni=pub.plumstatic.com#🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49
+vless://d4184ba0-ba38-4fb9-ba16-b689dffea829@static.72.73.238.62.clients.your-server.de:2087?flow=xtls-rprx-vision&fp=chrome&security=tls#🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 47
+vless://d4184ba0-ba38-4fb9-ba16-b689dffea829@static.134.104.98.91.clients.your-server.de:2087?flow=xtls-rprx-vision&fp=chrome&security=tls#🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48
+vless://c8cfbab2-e77c-4786-8a11-0ecb99e5a52d@static.152.3.18.78.clients.your-server.de:8443?security=tls&alpn=h2,http/1.1&fp=chrome&flow=xtls-rprx-vision&sni=static.159.132.31.2.clients.your-server.de#🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 51

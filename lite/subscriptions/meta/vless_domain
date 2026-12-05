@@ -23,7 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"❔ XX | 🟢 | vless | @NamiraConfigs | 51","type":"vless","server":"vme.kandochii.ir","port":11899,"uuid":"e7f97a40-74eb-418e-8410-41baf0a2ca1d","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"vme.kandochii.ir","flow":"xtls-rprx-vision"}
+  - {"name":"❔ XX | 🟢 | vless | @NamiraConfigs | 51","type":"vless","server":"static.152.3.18.78.clients.your-server.de","port":8443,"uuid":"c8cfbab2-e77c-4786-8a11-0ecb99e5a52d","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"static.159.132.31.2.clients.your-server.de","flow":"xtls-rprx-vision"}
 
 proxy-groups:
   - name: 🚀 Proxy
