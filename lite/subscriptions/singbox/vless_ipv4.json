@@ -89,7 +89,7 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "❔ XX | 🟢 | vless | @NamiraConfigs | 52"
+                "❔ XX | 🟢 | vless | @NamiraConfigs | 50"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -97,7 +97,7 @@
         {
             "interval": "10m",
             "outbounds": [
-                "❔ XX | 🟢 | vless | @NamiraConfigs | 52"
+                "❔ XX | 🟢 | vless | @NamiraConfigs | 50"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -109,25 +109,26 @@
             "type": "direct"
         },
         {
-            "tag": "❔ XX | 🟢 | vless | @NamiraConfigs | 52",
+            "tag": "❔ XX | 🟢 | vless | @NamiraConfigs | 50",
             "type": "vless",
-            "server": "179.254.166.8",
+            "server": "9.247.54.228",
             "server_port": 443,
-            "uuid": "ae63fc82-33cf-4e57-abf1-431067ee54ff",
-            "flow": "",
+            "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+            "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "rankbackoff.cleanfoodshop.org",
+                "server_name": "fc82dfx.nl8.h1clayd.click",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "chrome"
+                    "fingerprint": null
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw",
+                    "short_id": "7b2b1a14a6e0630d"
                 }
-            },
-            "transport": {
-                "type": "grpc",
-                "service_name": "/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/"
             }
         }
     ],

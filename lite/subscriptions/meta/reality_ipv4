@@ -23,7 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"🇺🇸 US | 🟢 | vless | @NamiraConfigs | 56","type":"vless","server":"153.52.155.139","port":8459,"uuid":"1466443a-f581-4df6-869b-8c6b4e07cff0","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"nl-edge.airlinesvpn.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"mTSn98b4yZG3im3ITn-kNLPbT8ljc9ILvAqiT4jyKXk","short-id":"0f0e381ec0c4690d"}}
+  - {"name":"❔ XX | 🟢 | vless | @NamiraConfigs | 50","type":"vless","server":"9.247.54.228","port":443,"uuid":"cda0862a-0f87-4be9-8ed8-1d0c9e382839","tls":true,"network":"xhttp","client-fingerprint":null,"udp":true,"servername":"fc82dfx.nl8.h1clayd.click","reality-opts":{"public-key":"dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw","short-id":"7b2b1a14a6e0630d"}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +37,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 56'
+      - '❔ XX | 🟢 | vless | @NamiraConfigs | 50'
 
   - name: 🌍 Global Media
     type: select

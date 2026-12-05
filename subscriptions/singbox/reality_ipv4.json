@@ -89,7 +89,8 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48"
+                "🇩🇰 DK | 🟢 | vless | @NamiraConfigs | 46",
+                "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 50"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -97,7 +98,8 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48"
+                "🇩🇰 DK | 🟢 | vless | @NamiraConfigs | 46",
+                "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 50"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -109,16 +111,16 @@
             "type": "direct"
         },
         {
-            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48",
+            "tag": "🇩🇰 DK | 🟢 | vless | @NamiraConfigs | 46",
             "type": "vless",
-            "server": "212.17.225.3",
+            "server": "157.228.68.226",
             "server_port": 443,
-            "uuid": "5ed9f5c9-1d49-4205-a8c5-edb59edbf005",
+            "uuid": "ab92c3c2-8ffa-4818-a54b-d901b00e348b",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "germ17.umarketvpn.pro",
+                "server_name": "copenhagen-416889.poiskfilma.org",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -126,8 +128,31 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "r2zulzFIc66rjRoChJpEWCgOWBOtxEUJnGNtg-ZBQ2A",
-                    "short_id": "07eabae533a93a12"
+                    "public_key": "U4ueJZS3RXP7627mO47i_xEj87bt19d5rb50R4Tm0wU",
+                    "short_id": "2bbf90074924dc80"
+                }
+            }
+        },
+        {
+            "tag": "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 50",
+            "type": "vless",
+            "server": "9.247.54.228",
+            "server_port": 443,
+            "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "fc82dfx.nl8.h1clayd.click",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": null
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw",
+                    "short_id": "7b2b1a14a6e0630d"
                 }
             }
         }

@@ -3,5 +3,7 @@
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 #support-url: https://t.me/yebekhe
 #profile-web-page-url: https://github.com/itsyebekhe/PSG
-vless://0e1901cc-77b0-4415-b17f-bb2cc45a9a4b@fdn1.gmax12.ir:8080?security=reality&flow=xtls-rprx-vision&sni=tgju.org&fp=firefox&pbk=tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc&sid=eb11f7630faaaf60#🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 45
-vless://ac2cd4f1-769a-4702-a1ea-e102541519d2@p11real1.greewebservices.ir:1020?fp=chrome&pbk=xwbp4EcOtus1W5Au4XCJJbCl9jCb4DwGgYQYEwUDqTY&security=reality&sid=354e34396eaa89ab&sni=play.googleapis.com#🇧🇬 BG | 🟢 | vless | @NamiraConfigs | 48
+vless://ab92c3c2-8ffa-4818-a54b-d901b00e348b@157.228.68.226:443?security=reality&pbk=U4ueJZS3RXP7627mO47i_xEj87bt19d5rb50R4Tm0wU&fp=firefox&flow=xtls-rprx-vision&sni=copenhagen-416889.poiskfilma.org&sid=2bbf90074924dc80#🇩🇰 DK | 🟢 | vless | @NamiraConfigs | 46
+vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@9.247.54.228:443?mode=auto&path=/0616f2d729aa&security=reality&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&type=xhttp&sni=fc82dfx.nl8.h1clayd.click&sid=7b2b1a14a6e0630d#🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 50
+vless://8fc082ef-787a-4413-9052-35f69f40a325@5e20f9103865.xirzema.ir:3081?encryption=mlkem768x25519plus.native.0rtt._8XpiKxeVj0J_QMkqalyPQL__1_5SDRoxBlZ4P4e83s&security=reality&sni=developer.nvidia.com&fp=chrome&pbk=CjdcfnYSPCOb9mxMIUtsaZ2BUeIYGkaReY_QI95D-1k&sid=6ef50b876ee477a1#🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 47
+vless://8fc082ef-787a-4413-9052-35f69f40a325@5e20f9103865.xirzema.ir:3081?encryption=mlkem768x25519plus.native.0rtt._8XpiKxeVj0J_QMkqalyPQL__1_5SDRoxBlZ4P4e83s&security=reality&sni=connect.microsoft.com&fp=chrome&pbk=CjdcfnYSPCOb9mxMIUtsaZ2BUeIYGkaReY_QI95D-1k&sid=18a7a405d1ea5ecc#🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48
