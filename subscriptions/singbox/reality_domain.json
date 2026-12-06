@@ -89,8 +89,8 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 47",
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48"
+                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 51",
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 52"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -98,8 +98,8 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 47",
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48"
+                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 51",
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 52"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -111,48 +111,48 @@
             "type": "direct"
         },
         {
-            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 47",
+            "tag": "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 51",
             "type": "vless",
-            "server": "5e20f9103865.xirzema.ir",
-            "server_port": 3081,
-            "uuid": "8fc082ef-787a-4413-9052-35f69f40a325",
+            "server": "frq.sublinkplas.ir",
+            "server_port": 12190,
+            "uuid": "2156c84b-049e-448d-8391-9d7c51f22aa6",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "developer.nvidia.com",
+                "server_name": "delivery.mp.microsoft.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "chrome"
+                    "fingerprint": "firefox"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "CjdcfnYSPCOb9mxMIUtsaZ2BUeIYGkaReY_QI95D-1k",
-                    "short_id": "6ef50b876ee477a1"
+                    "public_key": "33hVTwP-1rQYG0F92oXJ-o1zPo4Cc8n2Uml_i9tv6XM",
+                    "short_id": "aa74a7a98e86f2ed"
                 }
             }
         },
         {
-            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48",
+            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 52",
             "type": "vless",
-            "server": "5e20f9103865.xirzema.ir",
-            "server_port": 3081,
-            "uuid": "8fc082ef-787a-4413-9052-35f69f40a325",
+            "server": "grq2.sublinkplas.ir",
+            "server_port": 64361,
+            "uuid": "8f4074f1-8c25-4c64-a65f-8b4bf99d1c1e",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "connect.microsoft.com",
+                "server_name": "play.google.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "chrome"
+                    "fingerprint": "firefox"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "CjdcfnYSPCOb9mxMIUtsaZ2BUeIYGkaReY_QI95D-1k",
-                    "short_id": "18a7a405d1ea5ecc"
+                    "public_key": "BY0QfaqwH2Kv1WUU584R7NHcm4Z1Praq5YuYGrJ1BkM",
+                    "short_id": "3e5cba1bd6eb6221"
                 }
             }
         }

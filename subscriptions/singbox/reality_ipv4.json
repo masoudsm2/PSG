@@ -89,8 +89,8 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇩🇰 DK | 🟢 | vless | @NamiraConfigs | 46",
-                "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 50"
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49",
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -98,8 +98,8 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇩🇰 DK | 🟢 | vless | @NamiraConfigs | 46",
-                "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 50"
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49",
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -111,16 +111,16 @@
             "type": "direct"
         },
         {
-            "tag": "🇩🇰 DK | 🟢 | vless | @NamiraConfigs | 46",
+            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49",
             "type": "vless",
-            "server": "157.228.68.226",
+            "server": "45.131.65.153",
             "server_port": 443,
-            "uuid": "ab92c3c2-8ffa-4818-a54b-d901b00e348b",
+            "uuid": "e5827b6d-aa77-4ab8-a670-24193cfd1ec5",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "copenhagen-416889.poiskfilma.org",
+                "server_name": "auto-2.storagedirectguide.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -128,31 +128,31 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "U4ueJZS3RXP7627mO47i_xEj87bt19d5rb50R4Tm0wU",
-                    "short_id": "2bbf90074924dc80"
+                    "public_key": "AiLOqdc8MtLlRdtyjM9wNd1CIStXleOlP6-NCOSKlTg",
+                    "short_id": ""
                 }
             }
         },
         {
-            "tag": "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 50",
+            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50",
             "type": "vless",
-            "server": "9.247.54.228",
+            "server": "46.247.108.108",
             "server_port": 443,
-            "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+            "uuid": "e5827b6d-aa77-4ab8-a670-24193cfd1ec5",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "fc82dfx.nl8.h1clayd.click",
+                "server_name": "graff.cosmograff.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": null
+                    "fingerprint": "firefox"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw",
-                    "short_id": "7b2b1a14a6e0630d"
+                    "public_key": "K41mxSIT1WcM8QEiZQxs7n_qOroaPucFMHamzWICKVQ",
+                    "short_id": ""
                 }
             }
         }
