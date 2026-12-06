@@ -89,7 +89,7 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "❔ XX | 🟢 | vless | @NamiraConfigs | 52"
+                "❔ XX | 🔴 | vless | @NamiraConfigs | 51"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -97,7 +97,7 @@
         {
             "interval": "10m",
             "outbounds": [
-                "❔ XX | 🟢 | vless | @NamiraConfigs | 52"
+                "❔ XX | 🔴 | vless | @NamiraConfigs | 51"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -109,27 +109,13 @@
             "type": "direct"
         },
         {
-            "tag": "❔ XX | 🟢 | vless | @NamiraConfigs | 52",
+            "tag": "❔ XX | 🔴 | vless | @NamiraConfigs | 51",
             "type": "vless",
-            "server": "grq2.sublinkplas.ir",
-            "server_port": 64361,
-            "uuid": "8f4074f1-8c25-4c64-a65f-8b4bf99d1c1e",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "play.google.com",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "firefox"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "BY0QfaqwH2Kv1WUU584R7NHcm4Z1Praq5YuYGrJ1BkM",
-                    "short_id": "3e5cba1bd6eb6221"
-                }
-            }
+            "server": "dev.rivenbrook.com",
+            "server_port": 22,
+            "uuid": "040080b0-dbf1-0005-861f-9f7a794e1976",
+            "flow": "",
+            "packet_encoding": "xudp"
         }
     ],
     "route": {
