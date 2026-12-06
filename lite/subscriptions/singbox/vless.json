@@ -111,9 +111,9 @@
         {
             "tag": "❔ XX | 🔴 | vless | @NamiraConfigs | 51",
             "type": "vless",
-            "server": "dev.rivenbrook.com",
-            "server_port": 22,
-            "uuid": "040080b0-dbf1-0005-861f-9f7a794e1976",
+            "server": "tr.subscriptionservice.ir",
+            "server_port": 8443,
+            "uuid": "f9684004-228f-4d1d-a036-c5cc3d9cecf9",
             "flow": "",
             "packet_encoding": "xudp"
         }

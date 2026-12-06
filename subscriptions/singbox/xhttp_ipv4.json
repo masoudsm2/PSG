@@ -89,7 +89,8 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 50"
+                "🇮🇩 ID | 🟢 | vless | @NamiraConfigs | 48",
+                "🇸🇪 SE | 🟢 | vless | @NamiraConfigs | 50"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -97,7 +98,8 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 50"
+                "🇮🇩 ID | 🟢 | vless | @NamiraConfigs | 48",
+                "🇸🇪 SE | 🟢 | vless | @NamiraConfigs | 50"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -109,25 +111,48 @@
             "type": "direct"
         },
         {
-            "tag": "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 50",
+            "tag": "🇮🇩 ID | 🟢 | vless | @NamiraConfigs | 48",
             "type": "vless",
-            "server": "9.247.54.228",
+            "server": "31.58.191.93",
             "server_port": 443,
-            "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+            "uuid": "86420b69-84f9-4726-ab17-fb0a7bc05d8f",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "fc82dfx.nl8.h1clayd.click",
+                "server_name": "n4.fernstatic.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": null
+                    "fingerprint": "firefox"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw",
-                    "short_id": "7b2b1a14a6e0630d"
+                    "public_key": "0MSoevDfxrS1SB5IVdzFT2sMmicWY3Q1FjgZWbqsvXo",
+                    "short_id": "3b1a6acf74e481e7"
+                }
+            }
+        },
+        {
+            "tag": "🇸🇪 SE | 🟢 | vless | @NamiraConfigs | 50",
+            "type": "vless",
+            "server": "31.207.7.181",
+            "server_port": 8443,
+            "uuid": "55ba7b31-b0eb-4362-9c9b-fc53b0a53fab",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "se2.setlocation.top",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "lya2dqMRkfYPsewu8xXFBIa9t8bbAcOKbHOcvZekpVw",
+                    "short_id": "8d26268c8aae812c"
                 }
             }
         }
