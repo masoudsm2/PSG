@@ -89,8 +89,8 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇬🇧 GB | 🟢 | vless | @NamiraConfigs | 49",
-                "🇬🇧 GB | 🟢 | vless | @NamiraConfigs | 50"
+                "🇸🇪 SE | 🟢 | vless | @NamiraConfigs | 51",
+                "🇸🇪 SE | 🟢 | vless | @NamiraConfigs | 52"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -98,8 +98,8 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇬🇧 GB | 🟢 | vless | @NamiraConfigs | 49",
-                "🇬🇧 GB | 🟢 | vless | @NamiraConfigs | 50"
+                "🇸🇪 SE | 🟢 | vless | @NamiraConfigs | 51",
+                "🇸🇪 SE | 🟢 | vless | @NamiraConfigs | 52"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -111,48 +111,48 @@
             "type": "direct"
         },
         {
-            "tag": "🇬🇧 GB | 🟢 | vless | @NamiraConfigs | 49",
+            "tag": "🇸🇪 SE | 🟢 | vless | @NamiraConfigs | 51",
             "type": "vless",
-            "server": "assets.feydooomain.ir",
-            "server_port": 8080,
-            "uuid": "2b8579dd-2144-481d-aa25-df5522b51b74",
+            "server": "seq.sublinkplas.ir",
+            "server_port": 12190,
+            "uuid": "064bfe0c-923d-4882-9b2c-7a1d75fa108e",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "graphs.4cdn.de",
+                "server_name": "delivery.mp.microsoft.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "chrome"
+                    "fingerprint": "firefox"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "8WcbWB0iQzWq-LxSAIczFx1BQnQtNXQYfb1hs3iPS1s",
-                    "short_id": "a5aad528f5974b4f"
+                    "public_key": "33hVTwP-1rQYG0F92oXJ-o1zPo4Cc8n2Uml_i9tv6XM",
+                    "short_id": "8101b9ba16eb77c7"
                 }
             }
         },
         {
-            "tag": "🇬🇧 GB | 🟢 | vless | @NamiraConfigs | 50",
+            "tag": "🇸🇪 SE | 🟢 | vless | @NamiraConfigs | 52",
             "type": "vless",
-            "server": "assets.feydooomain.ir",
-            "server_port": 8080,
-            "uuid": "2b8579dd-2144-481d-aa25-df5522b51b74",
+            "server": "seq.sublinkplas.ir",
+            "server_port": 12190,
+            "uuid": "aa4d3b26-6ba6-45ee-afcb-0098af320b74",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "graphs.4cdn.de",
+                "server_name": "delivery.mp.microsoft.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "chrome"
+                    "fingerprint": "firefox"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "8WcbWB0iQzWq-LxSAIczFx1BQnQtNXQYfb1hs3iPS1s",
-                    "short_id": "a5aad528f5974b4f"
+                    "public_key": "33hVTwP-1rQYG0F92oXJ-o1zPo4Cc8n2Uml_i9tv6XM",
+                    "short_id": "3e5cba1bd6eb6221"
                 }
             }
         }
