@@ -89,8 +89,7 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇬🇧 GB | 🟢 | vless | @NamiraConfigs | 49",
-                "🇬🇧 GB | 🟢 | vless | @NamiraConfigs | 50"
+                "🇩🇪 DE | 🔴 | vless | @NamiraConfigs | 48"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -98,8 +97,7 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇬🇧 GB | 🟢 | vless | @NamiraConfigs | 49",
-                "🇬🇧 GB | 🟢 | vless | @NamiraConfigs | 50"
+                "🇩🇪 DE | 🔴 | vless | @NamiraConfigs | 48"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -111,50 +109,13 @@
             "type": "direct"
         },
         {
-            "tag": "🇬🇧 GB | 🟢 | vless | @NamiraConfigs | 49",
+            "tag": "🇩🇪 DE | 🔴 | vless | @NamiraConfigs | 48",
             "type": "vless",
-            "server": "assets.feydooomain.ir",
-            "server_port": 8080,
-            "uuid": "2b8579dd-2144-481d-aa25-df5522b51b74",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "graphs.4cdn.de",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "8WcbWB0iQzWq-LxSAIczFx1BQnQtNXQYfb1hs3iPS1s",
-                    "short_id": "a5aad528f5974b4f"
-                }
-            }
-        },
-        {
-            "tag": "🇬🇧 GB | 🟢 | vless | @NamiraConfigs | 50",
-            "type": "vless",
-            "server": "assets.feydooomain.ir",
-            "server_port": 8080,
-            "uuid": "2b8579dd-2144-481d-aa25-df5522b51b74",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "graphs.4cdn.de",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "8WcbWB0iQzWq-LxSAIczFx1BQnQtNXQYfb1hs3iPS1s",
-                    "short_id": "a5aad528f5974b4f"
-                }
-            }
+            "server": "ssospsll.rovfelo.ir",
+            "server_port": 999,
+            "uuid": "f536315a-16db-445b-ae94-a1f7617f1d6e",
+            "flow": "",
+            "packet_encoding": "xudp"
         }
     ],
     "route": {
