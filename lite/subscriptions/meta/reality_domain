@@ -23,7 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"❔ XX | 🟢 | vless | @NamiraConfigs | 52","type":"vless","server":"seq.sublinkplas.ir","port":12190,"uuid":"aa4d3b26-6ba6-45ee-afcb-0098af320b74","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"delivery.mp.microsoft.com","reality-opts":{"public-key":"33hVTwP-1rQYG0F92oXJ-o1zPo4Cc8n2Uml_i9tv6XM","short-id":"3e5cba1bd6eb6221"}}
+  - {"name":"❔ XX | 🟢 | vless | @NamiraConfigs | 51","type":"vless","server":"6d0d3ct.se5.h1clayd.shop","port":443,"uuid":"2d0e52a0-2600-46a2-9b98-14ac868ce341","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"6d0d3ct.se5.h1clayd.shop","reality-opts":{"public-key":"N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k","short-id":"5d790b096b251cd7"}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +37,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '❔ XX | 🟢 | vless | @NamiraConfigs | 52'
+      - '❔ XX | 🟢 | vless | @NamiraConfigs | 51'
 
   - name: 🌍 Global Media
     type: select

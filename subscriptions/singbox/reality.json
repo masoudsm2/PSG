@@ -89,7 +89,9 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 51"
+                "🇸🇪 SE | 🟢 | vless | @NamiraConfigs | 47",
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48",
+                "🇸🇪 SE | 🟢 | vless | @NamiraConfigs | 51"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -97,7 +99,9 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 51"
+                "🇸🇪 SE | 🟢 | vless | @NamiraConfigs | 47",
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48",
+                "🇸🇪 SE | 🟢 | vless | @NamiraConfigs | 51"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -109,25 +113,71 @@
             "type": "direct"
         },
         {
-            "tag": "🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 51",
+            "tag": "🇸🇪 SE | 🟢 | vless | @NamiraConfigs | 47",
             "type": "vless",
-            "server": "al.cloudload.org",
+            "server": "169.40.42.35",
             "server_port": 443,
-            "uuid": "bb91dcce-035d-4759-b2d5-bd5bd63a283c",
+            "uuid": "d65cc14c-f53f-4fe2-b262-97856601319c",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "al.cloudload.org",
+                "server_name": "yahoo.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "safari"
+                    "fingerprint": "chrome"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "eGTUZ3Yldc4A80oyCXEM0V5kULFUwM2NNF9QhDP4DSw",
-                    "short_id": "a1ab5a56bcca12"
+                    "public_key": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
+                    "short_id": "c39cc7310a"
+                }
+            }
+        },
+        {
+            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48",
+            "type": "vless",
+            "server": "153.56.229.45",
+            "server_port": 443,
+            "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "e3b2d8x.ch1.h1clayd.click",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "KsGVSj0SERucXqAqKbxFRIv5qioIhW5tCE33Bra2eQE",
+                    "short_id": "c898929c408fec52"
+                }
+            }
+        },
+        {
+            "tag": "🇸🇪 SE | 🟢 | vless | @NamiraConfigs | 51",
+            "type": "vless",
+            "server": "6d0d3ct.se5.h1clayd.shop",
+            "server_port": 443,
+            "uuid": "2d0e52a0-2600-46a2-9b98-14ac868ce341",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "6d0d3ct.se5.h1clayd.shop",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "firefox"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k",
+                    "short_id": "5d790b096b251cd7"
                 }
             }
         }
