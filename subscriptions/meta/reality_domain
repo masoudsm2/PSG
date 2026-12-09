@@ -23,7 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"❔ XX | 🟢 | vless | @NamiraConfigs | 48","type":"vless","server":"leviko-nl2019.shopingggg.ir","port":443,"uuid":"30371d35-af2a-4ed4-a7c7-d45a03a37a4d","tls":true,"network":"xhttp","client-fingerprint":null,"udp":true,"servername":"www.samsung.com","reality-opts":{"public-key":"AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y","short-id":"fced7dc1d1f38b1e"}}
+
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +37,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '❔ XX | 🟢 | vless | @NamiraConfigs | 48'
+
 
   - name: 🌍 Global Media
     type: select
