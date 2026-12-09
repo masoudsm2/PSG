@@ -89,7 +89,8 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 52"
+                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 48",
+                "🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 49"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -97,7 +98,8 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 52"
+                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 48",
+                "🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 49"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -109,25 +111,50 @@
             "type": "direct"
         },
         {
-            "tag": "🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 52",
+            "tag": "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 48",
             "type": "vless",
-            "server": "trn37.mobileemdad.top",
+            "server": "upload.plumstatic.com",
             "server_port": 443,
-            "uuid": "3d83dc75-2203-4319-b8d9-08587df0cc61",
+            "uuid": "397ed0a1-5afd-472b-b3d8-3112146bceef",
+            "flow": "",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "upload.plumstatic.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                }
+            },
+            "transport": {
+                "type": "ws",
+                "path": "/ws",
+                "headers": {
+                    "Host": "upload.plumstatic.com"
+                }
+            }
+        },
+        {
+            "tag": "🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 49",
+            "type": "vless",
+            "server": "trtn.fusetea.ir",
+            "server_port": 4545,
+            "uuid": "b5fa8497-0473-44e0-b85c-30e3151ba72a",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "delivery.mp.microsoft.com",
+                "server_name": "www.aparat.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "ios"
+                    "fingerprint": "chrome"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ",
-                    "short_id": "070a23aed243"
+                    "public_key": "NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM",
+                    "short_id": "1d1307693a8f18f9"
                 }
             }
         }

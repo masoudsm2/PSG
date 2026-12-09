@@ -89,7 +89,7 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "❔ XX | 🟢 | trojan | @NamiraConfigs | 49"
+                "🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 52"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -97,7 +97,7 @@
         {
             "interval": "10m",
             "outbounds": [
-                "❔ XX | 🟢 | trojan | @NamiraConfigs | 49"
+                "🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 52"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -109,11 +109,11 @@
             "type": "direct"
         },
         {
-            "tag": "❔ XX | 🟢 | trojan | @NamiraConfigs | 49",
+            "tag": "🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 52",
             "type": "trojan",
             "server": "panel.jeprost.ir",
             "server_port": 2097,
-            "password": "db649992e6c646be962597d0c3ac980f"
+            "password": "82cc729d3dfd4a5c9dd66aed20836d2e"
         }
     ],
     "route": {
