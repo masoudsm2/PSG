@@ -89,7 +89,7 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 52"
+                "❔ XX | 🔴 | vless | @NamiraConfigs | 50"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -97,7 +97,7 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 52"
+                "❔ XX | 🔴 | vless | @NamiraConfigs | 50"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -109,11 +109,13 @@
             "type": "direct"
         },
         {
-            "tag": "🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 52",
-            "type": "trojan",
-            "server": "panel.jeprost.ir",
-            "server_port": 2097,
-            "password": "82cc729d3dfd4a5c9dd66aed20836d2e"
+            "tag": "❔ XX | 🔴 | vless | @NamiraConfigs | 50",
+            "type": "vless",
+            "server": "no.krypton.info.tr",
+            "server_port": 1111,
+            "uuid": "91fecfe5-2b9e-4f65-96a3-ba5fc816be51",
+            "flow": "",
+            "packet_encoding": "xudp"
         }
     ],
     "route": {

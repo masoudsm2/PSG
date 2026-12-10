@@ -23,7 +23,8 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 49","type":"vless","server":"trtn.fusetea.ir","port":4545,"uuid":"b5fa8497-0473-44e0-b85c-30e3151ba72a","tls":true,"network":"xhttp","client-fingerprint":"chrome","udp":true,"servername":"www.aparat.com","reality-opts":{"public-key":"NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM","short-id":"1d1307693a8f18f9"}}
+  - {"name":"❔ XX | 🟢 | vless | @NamiraConfigs | 46","type":"vless","server":"gerald.viron.fun","port":2053,"uuid":"06074524-22ed-459f-b5a4-da7d2a76e766","tls":true,"network":"xhttp","client-fingerprint":"firefox","udp":true,"servername":"gerald.viron.fun","reality-opts":{"public-key":"ocRgBvhz0MUy83AE7uTVOfvW1FhgeVKS5tS2h0vNnyc","short-id":"67bb43ae092864c8"}}
+  - {"name":"🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 47","type":"vless","server":"bn.krypton.info.tr","port":1500,"uuid":"91fecfe5-2b9e-4f65-96a3-ba5fc816be51","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"arxiv.org","flow":"xtls-rprx-vision","reality-opts":{"public-key":"AmZpQrL6anpwch9Gr84yoLo4-87Ubpt9lH0lfUBZgD0","short-id":"392c2513a04dfb37"}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +38,8 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 49'
+      - '❔ XX | 🟢 | vless | @NamiraConfigs | 46'
+      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 47'
 
   - name: 🌍 Global Media
     type: select

@@ -89,7 +89,8 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 49"
+                "❔ XX | 🟢 | vless | @NamiraConfigs | 46",
+                "🇳🇱 NL | 🔴 | vless | @NamiraConfigs | 50"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -97,7 +98,8 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 49"
+                "❔ XX | 🟢 | vless | @NamiraConfigs | 46",
+                "🇳🇱 NL | 🔴 | vless | @NamiraConfigs | 50"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -109,27 +111,36 @@
             "type": "direct"
         },
         {
-            "tag": "🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 49",
+            "tag": "❔ XX | 🟢 | vless | @NamiraConfigs | 46",
             "type": "vless",
-            "server": "trtn.fusetea.ir",
-            "server_port": 4545,
-            "uuid": "b5fa8497-0473-44e0-b85c-30e3151ba72a",
+            "server": "gerald.viron.fun",
+            "server_port": 2053,
+            "uuid": "06074524-22ed-459f-b5a4-da7d2a76e766",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "www.aparat.com",
+                "server_name": "gerald.viron.fun",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "chrome"
+                    "fingerprint": "firefox"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM",
-                    "short_id": "1d1307693a8f18f9"
+                    "public_key": "ocRgBvhz0MUy83AE7uTVOfvW1FhgeVKS5tS2h0vNnyc",
+                    "short_id": "67bb43ae092864c8"
                 }
             }
+        },
+        {
+            "tag": "🇳🇱 NL | 🔴 | vless | @NamiraConfigs | 50",
+            "type": "vless",
+            "server": "no.krypton.info.tr",
+            "server_port": 1111,
+            "uuid": "91fecfe5-2b9e-4f65-96a3-ba5fc816be51",
+            "flow": "",
+            "packet_encoding": "xudp"
         }
     ],
     "route": {
