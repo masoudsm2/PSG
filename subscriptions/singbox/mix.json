@@ -89,11 +89,11 @@
             "outbounds": [
                 "auto",
                 "direct",
+                "🇺🇸 US | 🔴 | vless | @NamiraConfigs | 47",
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48",
                 "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49",
-                "🇦🇱 AL | 🟢 | vless | @NamiraConfigs | 50",
-                "🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 51",
-                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 52",
-                "🇧🇿 BZ | 🟢 | vless | @NamiraConfigs | 53"
+                "🇺🇸 US | 🔴 | vless | @NamiraConfigs | 50",
+                "🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 51"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -101,11 +101,11 @@
         {
             "interval": "10m",
             "outbounds": [
+                "🇺🇸 US | 🔴 | vless | @NamiraConfigs | 47",
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48",
                 "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49",
-                "🇦🇱 AL | 🟢 | vless | @NamiraConfigs | 50",
-                "🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 51",
-                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 52",
-                "🇧🇿 BZ | 🟢 | vless | @NamiraConfigs | 53"
+                "🇺🇸 US | 🔴 | vless | @NamiraConfigs | 50",
+                "🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 51"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -117,107 +117,72 @@
             "type": "direct"
         },
         {
-            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49",
+            "tag": "🇺🇸 US | 🔴 | vless | @NamiraConfigs | 47",
             "type": "vless",
-            "server": "x1.sky-line.ir",
-            "server_port": 1207,
-            "uuid": "a6fd3ff6-a1c8-434d-9d60-0f5023e28050",
-            "flow": "xtls-rprx-vision",
+            "server": "raaz.vsida.ir",
+            "server_port": 22,
+            "uuid": "9df8abae-763c-00ff-90d1-1bb7955dbd9c",
+            "flow": "",
+            "packet_encoding": "xudp"
+        },
+        {
+            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48",
+            "type": "vless",
+            "server": "18.173.205.64",
+            "server_port": 443,
+            "uuid": "c3a8fe3a-5203-44dd-b301-28815e71dcf6",
+            "flow": "",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "www.hetzner.com",
+                "server_name": "d3hyb2kq2ef9jr.cloudfront.net",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
                     "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "rkL_mbU3po3t6HzPV7Ya2I6nLZ8MIwkpv92ukf-k32o",
-                    "short_id": "664547eb567326e9"
+                }
+            },
+            "transport": {
+                "type": "ws",
+                "path": "/",
+                "headers": {
+                    "Host": "d3hyb2kq2ef9jr.cloudfront.net"
                 }
             }
         },
         {
-            "tag": "🇦🇱 AL | 🟢 | vless | @NamiraConfigs | 50",
+            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49",
             "type": "vless",
-            "server": "144.31.129.48",
+            "server": "gcore.best-cloud.ir",
             "server_port": 443,
-            "uuid": "991a2857-4944-42d7-b5da-cd62e102efee",
-            "flow": "xtls-rprx-vision",
+            "uuid": "c14f19c6-5bd9-4dcb-bcbd-00602bce555b",
+            "flow": "",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "fi1.s812331.shop",
+                "server_name": "portal.gcore.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "firefox"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE",
-                    "short_id": "e5853a24e1dcb789"
+                    "fingerprint": "chrome"
                 }
             }
+        },
+        {
+            "tag": "🇺🇸 US | 🔴 | vless | @NamiraConfigs | 50",
+            "type": "vless",
+            "server": "dev.rivenbrook.com",
+            "server_port": 22,
+            "uuid": "9df8abae-763c-00ff-90d1-1bb7955dbd9c",
+            "flow": "",
+            "packet_encoding": "xudp"
         },
         {
             "tag": "🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 51",
             "type": "trojan",
             "server": "panel.jeprost.ir",
             "server_port": 2097,
-            "password": "862c6b3f8bff4451b9259464dfc51376"
-        },
-        {
-            "tag": "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 52",
-            "type": "vless",
-            "server": "92.53.189.245",
-            "server_port": 443,
-            "uuid": "50414e45-4c5f-5a45-5553-548f3d923efa",
-            "flow": "",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "j8zyajexutxs.gdzliieyu01s.workers.dev",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/stream/PANEL_ZEUS/548f3d923efa/loc-1",
-                "headers": {
-                    "Host": "j8zyajexutxs.gdzliieyu01s.workers.dev"
-                }
-            }
-        },
-        {
-            "tag": "🇧🇿 BZ | 🟢 | vless | @NamiraConfigs | 53",
-            "type": "vless",
-            "server": "45.131.209.127",
-            "server_port": 443,
-            "uuid": "50414e45-4c5f-5a45-5553-548f3d923efa",
-            "flow": "",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "j8zyajexutxs.gdzliieyu01s.workers.dev",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/stream/PANEL_ZEUS/548f3d923efa/loc-0",
-                "headers": {
-                    "Host": "j8zyajexutxs.gdzliieyu01s.workers.dev"
-                }
-            }
+            "password": "72c40b2f2d2746d3b4f793767d441c73"
         }
     ],
     "route": {

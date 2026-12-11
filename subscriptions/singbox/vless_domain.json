@@ -89,7 +89,9 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49"
+                "🇺🇸 US | 🔴 | vless | @NamiraConfigs | 47",
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49",
+                "🇺🇸 US | 🔴 | vless | @NamiraConfigs | 50"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -97,7 +99,9 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49"
+                "🇺🇸 US | 🔴 | vless | @NamiraConfigs | 47",
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49",
+                "🇺🇸 US | 🔴 | vless | @NamiraConfigs | 50"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -109,27 +113,40 @@
             "type": "direct"
         },
         {
+            "tag": "🇺🇸 US | 🔴 | vless | @NamiraConfigs | 47",
+            "type": "vless",
+            "server": "raaz.vsida.ir",
+            "server_port": 22,
+            "uuid": "9df8abae-763c-00ff-90d1-1bb7955dbd9c",
+            "flow": "",
+            "packet_encoding": "xudp"
+        },
+        {
             "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49",
             "type": "vless",
-            "server": "x1.sky-line.ir",
-            "server_port": 1207,
-            "uuid": "a6fd3ff6-a1c8-434d-9d60-0f5023e28050",
-            "flow": "xtls-rprx-vision",
+            "server": "gcore.best-cloud.ir",
+            "server_port": 443,
+            "uuid": "c14f19c6-5bd9-4dcb-bcbd-00602bce555b",
+            "flow": "",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "www.hetzner.com",
+                "server_name": "portal.gcore.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
                     "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "rkL_mbU3po3t6HzPV7Ya2I6nLZ8MIwkpv92ukf-k32o",
-                    "short_id": "664547eb567326e9"
                 }
             }
+        },
+        {
+            "tag": "🇺🇸 US | 🔴 | vless | @NamiraConfigs | 50",
+            "type": "vless",
+            "server": "dev.rivenbrook.com",
+            "server_port": 22,
+            "uuid": "9df8abae-763c-00ff-90d1-1bb7955dbd9c",
+            "flow": "",
+            "packet_encoding": "xudp"
         }
     ],
     "route": {

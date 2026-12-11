@@ -89,8 +89,7 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "❔ XX | 🟢 | vless | @NamiraConfigs | 46",
-                "🇳🇱 NL | 🔴 | vless | @NamiraConfigs | 50"
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -98,8 +97,7 @@
         {
             "interval": "10m",
             "outbounds": [
-                "❔ XX | 🟢 | vless | @NamiraConfigs | 46",
-                "🇳🇱 NL | 🔴 | vless | @NamiraConfigs | 50"
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -111,36 +109,22 @@
             "type": "direct"
         },
         {
-            "tag": "❔ XX | 🟢 | vless | @NamiraConfigs | 46",
+            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49",
             "type": "vless",
-            "server": "gerald.viron.fun",
-            "server_port": 2053,
-            "uuid": "06074524-22ed-459f-b5a4-da7d2a76e766",
-            "flow": "xtls-rprx-vision",
+            "server": "gcore.best-cloud.ir",
+            "server_port": 443,
+            "uuid": "c14f19c6-5bd9-4dcb-bcbd-00602bce555b",
+            "flow": "",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "gerald.viron.fun",
+                "server_name": "portal.gcore.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "firefox"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "ocRgBvhz0MUy83AE7uTVOfvW1FhgeVKS5tS2h0vNnyc",
-                    "short_id": "67bb43ae092864c8"
+                    "fingerprint": "chrome"
                 }
             }
-        },
-        {
-            "tag": "🇳🇱 NL | 🔴 | vless | @NamiraConfigs | 50",
-            "type": "vless",
-            "server": "no.krypton.info.tr",
-            "server_port": 1111,
-            "uuid": "91fecfe5-2b9e-4f65-96a3-ba5fc816be51",
-            "flow": "",
-            "packet_encoding": "xudp"
         }
     ],
     "route": {
