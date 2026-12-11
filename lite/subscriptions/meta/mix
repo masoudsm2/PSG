@@ -23,7 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"❔ XX | 🔴 | vless | @NamiraConfigs | 50","type":"vless","server":"no.krypton.info.tr","port":1111,"uuid":"91fecfe5-2b9e-4f65-96a3-ba5fc816be51","tls":false,"network":"xhttp","client-fingerprint":"chrome","udp":true}
+
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +37,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '❔ XX | 🔴 | vless | @NamiraConfigs | 50'
+
 
   - name: 🌍 Global Media
     type: select

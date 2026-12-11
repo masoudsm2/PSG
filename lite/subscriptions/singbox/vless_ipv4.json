@@ -89,7 +89,7 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "❔ XX | 🟢 | vless | @NamiraConfigs | 51"
+                "❔ XX | 🟢 | vless | @NamiraConfigs | 53"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -97,7 +97,7 @@
         {
             "interval": "10m",
             "outbounds": [
-                "❔ XX | 🟢 | vless | @NamiraConfigs | 51"
+                "❔ XX | 🟢 | vless | @NamiraConfigs | 53"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -109,30 +109,28 @@
             "type": "direct"
         },
         {
-            "tag": "❔ XX | 🟢 | vless | @NamiraConfigs | 51",
+            "tag": "❔ XX | 🟢 | vless | @NamiraConfigs | 53",
             "type": "vless",
-            "server": "196.245.153.92",
+            "server": "45.131.209.127",
             "server_port": 443,
-            "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
-            "flow": "xtls-rprx-vision",
+            "uuid": "50414e45-4c5f-5a45-5553-548f3d923efa",
+            "flow": "",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "717252g.nl8.h1clayd.click",
+                "server_name": "j8zyajexutxs.gdzliieyu01s.workers.dev",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "ios"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU",
-                    "short_id": "d3bd772514c87d28"
+                    "fingerprint": "chrome"
                 }
             },
             "transport": {
-                "type": "grpc",
-                "service_name": "204adda7e3da"
+                "type": "ws",
+                "path": "/stream/PANEL_ZEUS/548f3d923efa/loc-0",
+                "headers": {
+                    "Host": "j8zyajexutxs.gdzliieyu01s.workers.dev"
+                }
             }
         }
     ],

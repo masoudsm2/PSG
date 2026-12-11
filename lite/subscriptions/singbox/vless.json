@@ -89,7 +89,7 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "❔ XX | 🔴 | vless | @NamiraConfigs | 50"
+                "❔ XX | 🟢 | vless | @NamiraConfigs | 53"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -97,7 +97,7 @@
         {
             "interval": "10m",
             "outbounds": [
-                "❔ XX | 🔴 | vless | @NamiraConfigs | 50"
+                "❔ XX | 🟢 | vless | @NamiraConfigs | 53"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -109,13 +109,29 @@
             "type": "direct"
         },
         {
-            "tag": "❔ XX | 🔴 | vless | @NamiraConfigs | 50",
+            "tag": "❔ XX | 🟢 | vless | @NamiraConfigs | 53",
             "type": "vless",
-            "server": "no.krypton.info.tr",
-            "server_port": 1111,
-            "uuid": "91fecfe5-2b9e-4f65-96a3-ba5fc816be51",
+            "server": "45.131.209.127",
+            "server_port": 443,
+            "uuid": "50414e45-4c5f-5a45-5553-548f3d923efa",
             "flow": "",
-            "packet_encoding": "xudp"
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "j8zyajexutxs.gdzliieyu01s.workers.dev",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                }
+            },
+            "transport": {
+                "type": "ws",
+                "path": "/stream/PANEL_ZEUS/548f3d923efa/loc-0",
+                "headers": {
+                    "Host": "j8zyajexutxs.gdzliieyu01s.workers.dev"
+                }
+            }
         }
     ],
     "route": {
