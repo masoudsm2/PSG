@@ -89,7 +89,8 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49"
+                "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 48",
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 51"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -97,7 +98,8 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49"
+                "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 48",
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 51"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -109,25 +111,48 @@
             "type": "direct"
         },
         {
-            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49",
+            "tag": "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 48",
             "type": "vless",
-            "server": "x1.sky-line.ir",
-            "server_port": 1207,
-            "uuid": "a6fd3ff6-a1c8-434d-9d60-0f5023e28050",
+            "server": "dankje-up.mycarservhpdd10.ir",
+            "server_port": 57589,
+            "uuid": "e82fb509-5254-438d-a724-cbc2c8e79adc",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "www.hetzner.com",
+                "server_name": "translate.google.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "chrome"
+                    "fingerprint": null
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "rkL_mbU3po3t6HzPV7Ya2I6nLZ8MIwkpv92ukf-k32o",
-                    "short_id": "664547eb567326e9"
+                    "public_key": "gBFztBOGR09-SyYVqBLB5ipwiX76taPdFPEfIKjK9jg",
+                    "short_id": "993c3d2bb93b03db"
+                }
+            }
+        },
+        {
+            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 51",
+            "type": "vless",
+            "server": "one.dzen-de-1.com",
+            "server_port": 443,
+            "uuid": "2b422539-d2d0-4b19-88f5-2c0f89eab43c",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "one.dzen-de-1.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "firefox"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "9F7JxyyP-TNLt0dY2xOB0_34I8W0xXIpFY7rZ7-L0Gg",
+                    "short_id": "19aa22f681923dc8"
                 }
             }
         }

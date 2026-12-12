@@ -89,10 +89,9 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇺🇸 US | 🔴 | vless | @NamiraConfigs | 47",
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49",
-                "🇺🇸 US | 🔴 | vless | @NamiraConfigs | 50",
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48"
+                "🇫🇮 FI | 🔴 | vless | @NamiraConfigs | 47",
+                "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 48",
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 51"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -100,10 +99,9 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇺🇸 US | 🔴 | vless | @NamiraConfigs | 47",
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49",
-                "🇺🇸 US | 🔴 | vless | @NamiraConfigs | 50",
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48"
+                "🇫🇮 FI | 🔴 | vless | @NamiraConfigs | 47",
+                "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 48",
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 51"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -115,63 +113,57 @@
             "type": "direct"
         },
         {
-            "tag": "🇺🇸 US | 🔴 | vless | @NamiraConfigs | 47",
+            "tag": "🇫🇮 FI | 🔴 | vless | @NamiraConfigs | 47",
             "type": "vless",
-            "server": "raaz.vsida.ir",
-            "server_port": 22,
-            "uuid": "9df8abae-763c-00ff-90d1-1bb7955dbd9c",
+            "server": "swe4.mlbaz.ir",
+            "server_port": 8880,
+            "uuid": "237563d5-7a43-4b10-b8c3-e456e974cc31",
             "flow": "",
             "packet_encoding": "xudp"
         },
         {
-            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49",
+            "tag": "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 48",
             "type": "vless",
-            "server": "gcore.best-cloud.ir",
-            "server_port": 443,
-            "uuid": "c14f19c6-5bd9-4dcb-bcbd-00602bce555b",
-            "flow": "",
+            "server": "dankje-up.mycarservhpdd10.ir",
+            "server_port": 57589,
+            "uuid": "e82fb509-5254-438d-a724-cbc2c8e79adc",
+            "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "portal.gcore.com",
+                "server_name": "translate.google.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "chrome"
+                    "fingerprint": null
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "gBFztBOGR09-SyYVqBLB5ipwiX76taPdFPEfIKjK9jg",
+                    "short_id": "993c3d2bb93b03db"
                 }
             }
         },
         {
-            "tag": "🇺🇸 US | 🔴 | vless | @NamiraConfigs | 50",
+            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 51",
             "type": "vless",
-            "server": "dev.rivenbrook.com",
-            "server_port": 22,
-            "uuid": "9df8abae-763c-00ff-90d1-1bb7955dbd9c",
-            "flow": "",
-            "packet_encoding": "xudp"
-        },
-        {
-            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48",
-            "type": "vless",
-            "server": "18.173.205.64",
+            "server": "one.dzen-de-1.com",
             "server_port": 443,
-            "uuid": "c3a8fe3a-5203-44dd-b301-28815e71dcf6",
-            "flow": "",
+            "uuid": "2b422539-d2d0-4b19-88f5-2c0f89eab43c",
+            "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "d3hyb2kq2ef9jr.cloudfront.net",
+                "server_name": "one.dzen-de-1.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "chrome"
-                }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/",
-                "headers": {
-                    "Host": "d3hyb2kq2ef9jr.cloudfront.net"
+                    "fingerprint": "firefox"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "9F7JxyyP-TNLt0dY2xOB0_34I8W0xXIpFY7rZ7-L0Gg",
+                    "short_id": "19aa22f681923dc8"
                 }
             }
         }
