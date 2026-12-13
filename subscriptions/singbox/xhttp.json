@@ -89,8 +89,7 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 48",
-                "🇸🇪 SE | 🟢 | trojan | @NamiraConfigs | 49"
+                "🇷🇺 RU | 🟢 | vless | @NamiraConfigs | 50"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -98,8 +97,7 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 48",
-                "🇸🇪 SE | 🟢 | trojan | @NamiraConfigs | 49"
+                "🇷🇺 RU | 🟢 | vless | @NamiraConfigs | 50"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -111,34 +109,22 @@
             "type": "direct"
         },
         {
-            "tag": "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 48",
+            "tag": "🇷🇺 RU | 🟢 | vless | @NamiraConfigs | 50",
             "type": "vless",
-            "server": "dankje-up.mycarservhpdd10.ir",
-            "server_port": 57589,
-            "uuid": "e82fb509-5254-438d-a724-cbc2c8e79adc",
-            "flow": "xtls-rprx-vision",
+            "server": "196.240.6.122",
+            "server_port": 443,
+            "uuid": "96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50",
+            "flow": "",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "translate.google.com",
+                "server_name": "96c7d0b7.ferrin.uk",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": null
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "gBFztBOGR09-SyYVqBLB5ipwiX76taPdFPEfIKjK9jg",
-                    "short_id": "993c3d2bb93b03db"
+                    "fingerprint": "chrome"
                 }
             }
-        },
-        {
-            "tag": "🇸🇪 SE | 🟢 | trojan | @NamiraConfigs | 49",
-            "type": "trojan",
-            "server": "xuipanel.ahbpanel.ir",
-            "server_port": 21001,
-            "password": "DYoBmr7B2oYVnRqqGgj059BP+qvqHSzAEUVYrSzkAjY="
         }
     ],
     "route": {

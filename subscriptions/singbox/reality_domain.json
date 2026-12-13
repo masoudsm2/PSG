@@ -89,9 +89,8 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇧🇬 BG | 🟢 | vless | @NamiraConfigs | 48",
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49",
-                "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 51"
+                "🇮🇷 IR | 🟢 | vless | @NamiraConfigs | 48",
+                "🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 49"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -99,9 +98,8 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇧🇬 BG | 🟢 | vless | @NamiraConfigs | 48",
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49",
-                "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 51"
+                "🇮🇷 IR | 🟢 | vless | @NamiraConfigs | 48",
+                "🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 49"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -113,16 +111,16 @@
             "type": "direct"
         },
         {
-            "tag": "🇧🇬 BG | 🟢 | vless | @NamiraConfigs | 48",
+            "tag": "🇮🇷 IR | 🟢 | vless | @NamiraConfigs | 48",
             "type": "vless",
-            "server": "areal3.greewebservices.ir",
-            "server_port": 4445,
-            "uuid": "d2304345-7659-41ed-8052-b7f188201553",
+            "server": "turkey.cjclub.ir",
+            "server_port": 23586,
+            "uuid": "2165f242-3820-4d3f-b787-1e6bd7f61417",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "amp-api-edge.apps.apple.com",
+                "server_name": "www.cloudflare.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -130,22 +128,22 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8",
-                    "short_id": "e3085d4fc679ba12"
+                    "public_key": "1VGyvkkchNgOK3eirFFUnaEVt8cbW_k9UDAiQN8QyT8",
+                    "short_id": "79fb9a1d1e"
                 }
             }
         },
         {
-            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49",
+            "tag": "🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 49",
             "type": "vless",
-            "server": "panel.jorvexo.ir",
-            "server_port": 1152,
-            "uuid": "685d9254-1427-4527-99b1-71d18e67afd1",
+            "server": "nx.shadowcrow.ir",
+            "server_port": 2093,
+            "uuid": "00d598f7-7273-4f8a-8ebb-c2715d3996c0",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "in.tradingview.com",
+                "server_name": "speed.cloudflare.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -153,31 +151,8 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "Fmhl6wGywDftzMcxYFyzGrlHvP-XCwujzo_ULibHfHE",
-                    "short_id": "ead6bdba606219a2"
-                }
-            }
-        },
-        {
-            "tag": "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 51",
-            "type": "vless",
-            "server": "ultranl13.scalenot.com",
-            "server_port": 443,
-            "uuid": "a9326747-fcd9-466d-b451-9495457edfae",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "ultranl13.scalenot.com",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "firefox"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "KG_bLNMYG1O7yES8_6mAhZjjv8f5u759ZP86i5hIETo",
-                    "short_id": "48900d5e744ad448"
+                    "public_key": "MReUy6En4SVITy59vCH7hi5YpnEptMVSCZrheBzeyCY",
+                    "short_id": "cfc194e774eea858"
                 }
             }
         }

@@ -89,7 +89,7 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48"
+                "🇷🇺 RU | 🟢 | vless | @NamiraConfigs | 50"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -97,7 +97,7 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48"
+                "🇷🇺 RU | 🟢 | vless | @NamiraConfigs | 50"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -109,27 +109,20 @@
             "type": "direct"
         },
         {
-            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48",
+            "tag": "🇷🇺 RU | 🟢 | vless | @NamiraConfigs | 50",
             "type": "vless",
-            "server": "18.173.205.64",
+            "server": "196.240.6.122",
             "server_port": 443,
-            "uuid": "c3a8fe3a-5203-44dd-b301-28815e71dcf6",
+            "uuid": "96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50",
             "flow": "",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "d3hyb2kq2ef9jr.cloudfront.net",
+                "server_name": "96c7d0b7.ferrin.uk",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
                     "fingerprint": "chrome"
-                }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/",
-                "headers": {
-                    "Host": "d3hyb2kq2ef9jr.cloudfront.net"
                 }
             }
         }

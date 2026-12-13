@@ -89,7 +89,7 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 50"
+                "🇷🇺 RU | 🟢 | vless | @NamiraConfigs | 50"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -97,7 +97,7 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 50"
+                "🇷🇺 RU | 🟢 | vless | @NamiraConfigs | 50"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -109,16 +109,16 @@
             "type": "direct"
         },
         {
-            "tag": "🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 50",
+            "tag": "🇷🇺 RU | 🟢 | vless | @NamiraConfigs | 50",
             "type": "vless",
-            "server": "31.76.30.253",
-            "server_port": 8010,
-            "uuid": "43875cea-4940-4e9c-8362-b3858171968f",
+            "server": "196.240.6.122",
+            "server_port": 443,
+            "uuid": "96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50",
             "flow": "",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "fi2.detectivegame.world",
+                "server_name": "96c7d0b7.ferrin.uk",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
