@@ -89,7 +89,7 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 51"
+                "❔ XX | 🔴 | vless | @NamiraConfigs | 52"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -97,7 +97,7 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 51"
+                "❔ XX | 🔴 | vless | @NamiraConfigs | 52"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -109,27 +109,13 @@
             "type": "direct"
         },
         {
-            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 51",
+            "tag": "❔ XX | 🔴 | vless | @NamiraConfigs | 52",
             "type": "vless",
-            "server": "one.dzen-de-1.com",
-            "server_port": 443,
-            "uuid": "2b422539-d2d0-4b19-88f5-2c0f89eab43c",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "one.dzen-de-1.com",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "firefox"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "9F7JxyyP-TNLt0dY2xOB0_34I8W0xXIpFY7rZ7-L0Gg",
-                    "short_id": "19aa22f681923dc8"
-                }
-            }
+            "server": "trx.koomeh.net",
+            "server_port": 80,
+            "uuid": "5cdb2d1d-f01b-46a3-8f53-524750fa704e",
+            "flow": "",
+            "packet_encoding": "xudp"
         }
     ],
     "route": {
