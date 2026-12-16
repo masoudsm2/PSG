@@ -89,7 +89,7 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 46"
+                "🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 48"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -97,7 +97,7 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 46"
+                "🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 48"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -109,16 +109,16 @@
             "type": "direct"
         },
         {
-            "tag": "🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 46",
+            "tag": "🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 48",
             "type": "vless",
-            "server": "179.253.95.78",
+            "server": "179.253.95.102",
             "server_port": 8443,
-            "uuid": "e2585510-5cb9-4626-b9a1-c6bc90f73970",
+            "uuid": "ed2221a0-8ffa-4e83-bd7e-d196f0f18bae",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "179-253-95-78.nip.io",
+                "server_name": "179-253-95-102.nip.io",
                 "insecure": true,
                 "utls": {
                     "enabled": true,

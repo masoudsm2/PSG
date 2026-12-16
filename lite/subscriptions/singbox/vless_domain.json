@@ -89,7 +89,7 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "❔ XX | 🟢 | vless | @NamiraConfigs | 50"
+                "❔ XX | 🟢 | vless | @NamiraConfigs | 49"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -97,7 +97,7 @@
         {
             "interval": "10m",
             "outbounds": [
-                "❔ XX | 🟢 | vless | @NamiraConfigs | 50"
+                "❔ XX | 🟢 | vless | @NamiraConfigs | 49"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -109,16 +109,16 @@
             "type": "direct"
         },
         {
-            "tag": "❔ XX | 🟢 | vless | @NamiraConfigs | 50",
+            "tag": "❔ XX | 🟢 | vless | @NamiraConfigs | 49",
             "type": "vless",
-            "server": "f96eb7fd66d4.salzivo.ir",
-            "server_port": 5531,
-            "uuid": "05295050-c3de-46a0-a563-96314ac6f5e8",
+            "server": "tr2.devmixa.ir",
+            "server_port": 8443,
+            "uuid": "b9ec45d9-0e0e-41e7-9807-937eebe982fd",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "www.hetzner.com",
+                "server_name": "aparat.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -126,8 +126,8 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "2OuZJuGEcFH3briNXZhKUPmvyDbq86JHdGRi5s-vEwg",
-                    "short_id": "67d105061597d8aa"
+                    "public_key": "MYeG5kHdzNLE4aQzoO84NL_x0W2NC-voYGUTi1sO93s",
+                    "short_id": "866620a6c222c04c"
                 }
             }
         }
