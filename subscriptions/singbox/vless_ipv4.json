@@ -89,8 +89,7 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50",
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 52"
+                "🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 46"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -98,8 +97,7 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50",
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 52"
+                "🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 46"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -111,34 +109,16 @@
             "type": "direct"
         },
         {
-            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50",
+            "tag": "🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 46",
             "type": "vless",
-            "server": "167.233.183.188",
-            "server_port": 443,
-            "uuid": "2f96b2b2-a5f5-417b-a5c5-77e106abcd02",
-            "flow": "",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "static.108.112.28.2.clients.your-server.de",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                }
-            }
-        },
-        {
-            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 52",
-            "type": "vless",
-            "server": "31.172.71.141",
-            "server_port": 443,
-            "uuid": "e9a26cdb-9557-4575-971b-49ce16f905ac",
+            "server": "179.253.95.78",
+            "server_port": 8443,
+            "uuid": "e2585510-5cb9-4626-b9a1-c6bc90f73970",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "anytype.io",
+                "server_name": "179-253-95-78.nip.io",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -146,8 +126,8 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A",
-                    "short_id": "eb3f70d5c2adb308"
+                    "public_key": "CaiFtjewWx5iv7SQiOx9bayaWuMDet4P2zsc6EecIhQ",
+                    "short_id": "ecadb24f270b5e29"
                 }
             }
         }
