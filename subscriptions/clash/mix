@@ -23,7 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-
+  - {"name":"🇺🇸 US | 🟢 | trojan | @NamiraConfigs | 51","type":"trojan","server":"104.18.43.174","port":443,"password":"xhl549341","skip-cert-verify":false}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +37,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-
+      - '🇺🇸 US | 🟢 | trojan | @NamiraConfigs | 51'
 
   - name: 🌍 Global Media
     type: select
