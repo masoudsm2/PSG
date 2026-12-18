@@ -89,7 +89,7 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "❔ XX | 🟢 | vless | @NamiraConfigs | 51"
+                "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 53"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -97,7 +97,7 @@
         {
             "interval": "10m",
             "outbounds": [
-                "❔ XX | 🟢 | vless | @NamiraConfigs | 51"
+                "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 53"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -109,30 +109,26 @@
             "type": "direct"
         },
         {
-            "tag": "❔ XX | 🟢 | vless | @NamiraConfigs | 51",
+            "tag": "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 53",
             "type": "vless",
-            "server": "196.245.153.92",
+            "server": "199.195.198.44",
             "server_port": 443,
-            "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+            "uuid": "89fe9fc2-c19b-5a13-ac5d-13edc7a408e8",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "717252g.nl8.h1clayd.click",
+                "server_name": "gateway.icloud.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "ios"
+                    "fingerprint": "chrome"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU",
-                    "short_id": "d3bd772514c87d28"
+                    "public_key": "pU6GeeLYaSzkwHX9DYSsXoCOKqxwNW516OqWC51EAFE",
+                    "short_id": "7c5ccad252201846"
                 }
-            },
-            "transport": {
-                "type": "grpc",
-                "service_name": "204adda7e3da"
             }
         }
     ],
