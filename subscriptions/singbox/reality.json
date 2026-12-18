@@ -89,10 +89,7 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 46",
-                "🇬🇧 GB | 🟢 | vless | @NamiraConfigs | 49",
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 47",
-                "🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 50"
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -100,10 +97,7 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 46",
-                "🇬🇧 GB | 🟢 | vless | @NamiraConfigs | 49",
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 47",
-                "🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 50"
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -115,85 +109,16 @@
             "type": "direct"
         },
         {
-            "tag": "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 46",
+            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48",
             "type": "vless",
-            "server": "172.99.189.35",
-            "server_port": 52014,
-            "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+            "server": "5.75.168.82",
+            "server_port": 64361,
+            "uuid": "aaed8b49-d3a0-4ec7-a000-e63c7dfecd51",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "cloudflare.com",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "random"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-                    "short_id": "d4b7e8c1a9f2b3e5"
-                }
-            }
-        },
-        {
-            "tag": "🇬🇧 GB | 🟢 | vless | @NamiraConfigs | 49",
-            "type": "vless",
-            "server": "38.114.120.4",
-            "server_port": 52014,
-            "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "cloudflare.com",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "random"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-                    "short_id": "d4b7e8c1a9f2b3e5"
-                }
-            }
-        },
-        {
-            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 47",
-            "type": "vless",
-            "server": "drink.qirvud.ir",
-            "server_port": 8080,
-            "uuid": "5565d325-4c89-4854-6002-c1f9f7141149",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "tgju.org",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "VWvCT973Kwpyvyv1Lt0OvobOQOl6I3QAPRHx4xheSis",
-                    "short_id": "9aedd2b94769"
-                }
-            }
-        },
-        {
-            "tag": "🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 50",
-            "type": "vless",
-            "server": "0dbe20t.pl9.pellwick.top",
-            "server_port": 443,
-            "uuid": "cd4d6821-8096-4f63-b853-9e587d72dadc",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "0dbe20t.pl9.pellwick.top",
+                "server_name": "play.google.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -201,8 +126,8 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "NZUxn8OHbUou4yBh1fE0XN1F2n6qjxYRh0P1AvUtDhM",
-                    "short_id": "a0b179dd8354b7b2"
+                    "public_key": "BY0QfaqwH2Kv1WUU584R7NHcm4Z1Praq5YuYGrJ1BkM",
+                    "short_id": "aa74a7a98e86f2ed"
                 }
             }
         }

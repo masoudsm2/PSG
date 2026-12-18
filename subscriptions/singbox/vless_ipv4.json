@@ -89,9 +89,9 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 46",
-                "🇸🇬 SG | 🟢 | vless | @NamiraConfigs | 48",
-                "🇬🇧 GB | 🟢 | vless | @NamiraConfigs | 49"
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48",
+                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 50",
+                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 51"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -99,9 +99,9 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 46",
-                "🇸🇬 SG | 🟢 | vless | @NamiraConfigs | 48",
-                "🇬🇧 GB | 🟢 | vless | @NamiraConfigs | 49"
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48",
+                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 50",
+                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 51"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -113,39 +113,39 @@
             "type": "direct"
         },
         {
-            "tag": "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 46",
+            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48",
             "type": "vless",
-            "server": "172.99.189.35",
-            "server_port": 52014,
-            "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+            "server": "5.75.168.82",
+            "server_port": 64361,
+            "uuid": "aaed8b49-d3a0-4ec7-a000-e63c7dfecd51",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "cloudflare.com",
+                "server_name": "play.google.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "random"
+                    "fingerprint": "firefox"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-                    "short_id": "d4b7e8c1a9f2b3e5"
+                    "public_key": "BY0QfaqwH2Kv1WUU584R7NHcm4Z1Praq5YuYGrJ1BkM",
+                    "short_id": "aa74a7a98e86f2ed"
                 }
             }
         },
         {
-            "tag": "🇸🇬 SG | 🟢 | vless | @NamiraConfigs | 48",
+            "tag": "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 50",
             "type": "vless",
-            "server": "154.194.12.251",
-            "server_port": 443,
-            "uuid": "50414e45-4c5f-5a45-5553-872babc7e24d",
+            "server": "172.64.150.205",
+            "server_port": 2083,
+            "uuid": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
             "flow": "",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "1jzx8seluqcs.mahdiharchegani.workers.dev",
+                "server_name": "site.check-looks.space",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -154,32 +154,34 @@
             },
             "transport": {
                 "type": "ws",
-                "path": "/stream/PANEL_ZEUS/872babc7e24d/loc-0",
+                "path": "/?TELEGRAM--mtmvpn--MTMVPN--mtmvpn--MTMVPN?ed=2560",
                 "headers": {
-                    "Host": "1jzx8seluqcs.mahdiharchegani.workers.dev"
+                    "Host": "site.check-looks.space"
                 }
             }
         },
         {
-            "tag": "🇬🇧 GB | 🟢 | vless | @NamiraConfigs | 49",
+            "tag": "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 51",
             "type": "vless",
-            "server": "38.114.120.4",
-            "server_port": 52014,
-            "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-            "flow": "xtls-rprx-vision",
+            "server": "104.19.52.70",
+            "server_port": 8443,
+            "uuid": "fceb3200-2516-47d2-8e28-d04ecde9427a",
+            "flow": "",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "cloudflare.com",
+                "server_name": "104.19.52.70",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "random"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-                    "short_id": "d4b7e8c1a9f2b3e5"
+                    "fingerprint": "chrome"
+                }
+            },
+            "transport": {
+                "type": "ws",
+                "path": "/fp=chrome",
+                "headers": {
+                    "Host": "104.19.52.70"
                 }
             }
         }

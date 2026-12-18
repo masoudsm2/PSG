@@ -23,7 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 50","type":"vless","server":"0dbe20t.pl9.pellwick.top","port":443,"uuid":"cd4d6821-8096-4f63-b853-9e587d72dadc","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"0dbe20t.pl9.pellwick.top","reality-opts":{"public-key":"NZUxn8OHbUou4yBh1fE0XN1F2n6qjxYRh0P1AvUtDhM","short-id":"a0b179dd8354b7b2"}}
+  - {"name":"🇺🇸 US | 🟢 | vless | @NamiraConfigs | 47","type":"vless","server":"saas.sin.fan","port":2083,"uuid":"5d7b401c-78fa-4254-872e-6d42bf7e75ec","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"vp25.1145678.xyz","ws-opts":{"path":"/comics/ads/thread","headers":{"Host":"vp25.1145678.xyz"}}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +37,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 50'
+      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 47'
 
   - name: 🌍 Global Media
     type: select

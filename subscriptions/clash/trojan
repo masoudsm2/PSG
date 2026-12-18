@@ -23,7 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"🇺🇸 US | 🟢 | trojan | @NamiraConfigs | 51","type":"trojan","server":"knz9lvezu0ds.mooiieenn.workers.dev","port":443,"password":"50414e45-4c5f-5a45-5553-0bc3065943fb","skip-cert-verify":false}
+  - {"name":"🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 49","type":"trojan","server":"panel.jeprost.ir","port":2097,"password":"b58fd30b9687414ab19add2c9fe548c9","skip-cert-verify":false}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +37,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇺🇸 US | 🟢 | trojan | @NamiraConfigs | 51'
+      - '🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 49'
 
   - name: 🌍 Global Media
     type: select
