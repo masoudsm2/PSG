@@ -23,7 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"🇺🇸 US | 🟢 | trojan | @NamiraConfigs | 51","type":"trojan","server":"104.18.43.174","port":443,"password":"xhl549341","skip-cert-verify":false}
+  - {"name":"🇺🇸 US | 🟢 | trojan | @NamiraConfigs | 51","type":"trojan","server":"knz9lvezu0ds.mooiieenn.workers.dev","port":443,"password":"50414e45-4c5f-5a45-5553-0bc3065943fb","skip-cert-verify":false}
 
 proxy-groups:
   - name: 🚀 Proxy

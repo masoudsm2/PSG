@@ -111,12 +111,12 @@
         {
             "tag": "🇺🇸 US | 🟢 | trojan | @NamiraConfigs | 51",
             "type": "trojan",
-            "server": "104.18.43.174",
+            "server": "knz9lvezu0ds.mooiieenn.workers.dev",
             "server_port": 443,
-            "password": "xhl549341",
+            "password": "50414e45-4c5f-5a45-5553-0bc3065943fb",
             "tls": {
                 "enabled": true,
-                "server_name": "tro.baiyi.cloudns.org",
+                "server_name": "knz9lvezu0ds.mooiieenn.workers.dev",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -125,9 +125,9 @@
             },
             "transport": {
                 "type": "ws",
-                "path": "/",
+                "path": "/stream/PANEL_ZEUS/0bc3065943fb",
                 "headers": {
-                    "Host": "tro.baiyi.cloudns.org"
+                    "Host": "knz9lvezu0ds.mooiieenn.workers.dev"
                 }
             }
         }

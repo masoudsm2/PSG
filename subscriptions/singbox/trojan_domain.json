@@ -89,7 +89,7 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 48"
+                "🇺🇸 US | 🟢 | trojan | @NamiraConfigs | 51"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -97,7 +97,7 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 48"
+                "🇺🇸 US | 🟢 | trojan | @NamiraConfigs | 51"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -109,11 +109,27 @@
             "type": "direct"
         },
         {
-            "tag": "🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 48",
+            "tag": "🇺🇸 US | 🟢 | trojan | @NamiraConfigs | 51",
             "type": "trojan",
-            "server": "panel.jeprost.ir",
-            "server_port": 2097,
-            "password": "b4c5061bb54a4702827cd777f1ecba2c"
+            "server": "knz9lvezu0ds.mooiieenn.workers.dev",
+            "server_port": 443,
+            "password": "50414e45-4c5f-5a45-5553-0bc3065943fb",
+            "tls": {
+                "enabled": true,
+                "server_name": "knz9lvezu0ds.mooiieenn.workers.dev",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                }
+            },
+            "transport": {
+                "type": "ws",
+                "path": "/stream/PANEL_ZEUS/0bc3065943fb",
+                "headers": {
+                    "Host": "knz9lvezu0ds.mooiieenn.workers.dev"
+                }
+            }
         }
     ],
     "route": {
