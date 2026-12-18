@@ -89,7 +89,7 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "❔ XX | 🟢 | trojan | @NamiraConfigs | 51"
+                "❔ XX | 🟢 | vless | @NamiraConfigs | 50"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -97,7 +97,7 @@
         {
             "interval": "10m",
             "outbounds": [
-                "❔ XX | 🟢 | trojan | @NamiraConfigs | 51"
+                "❔ XX | 🟢 | vless | @NamiraConfigs | 50"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -109,25 +109,25 @@
             "type": "direct"
         },
         {
-            "tag": "❔ XX | 🟢 | trojan | @NamiraConfigs | 51",
-            "type": "trojan",
-            "server": "knz9lvezu0ds.mooiieenn.workers.dev",
+            "tag": "❔ XX | 🟢 | vless | @NamiraConfigs | 50",
+            "type": "vless",
+            "server": "0dbe20t.pl9.pellwick.top",
             "server_port": 443,
-            "password": "50414e45-4c5f-5a45-5553-0bc3065943fb",
+            "uuid": "cd4d6821-8096-4f63-b853-9e587d72dadc",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "knz9lvezu0ds.mooiieenn.workers.dev",
+                "server_name": "0dbe20t.pl9.pellwick.top",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "chrome"
-                }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/stream/PANEL_ZEUS/0bc3065943fb",
-                "headers": {
-                    "Host": "knz9lvezu0ds.mooiieenn.workers.dev"
+                    "fingerprint": "firefox"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "NZUxn8OHbUou4yBh1fE0XN1F2n6qjxYRh0P1AvUtDhM",
+                    "short_id": "a0b179dd8354b7b2"
                 }
             }
         }

@@ -89,7 +89,8 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇫🇷 FR | 🔴 | vless | @NamiraConfigs | 49"
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 47",
+                "🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 50"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -97,7 +98,8 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇫🇷 FR | 🔴 | vless | @NamiraConfigs | 49"
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 47",
+                "🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 50"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -109,13 +111,50 @@
             "type": "direct"
         },
         {
-            "tag": "🇫🇷 FR | 🔴 | vless | @NamiraConfigs | 49",
+            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 47",
             "type": "vless",
-            "server": "toolymusic.pcsfolder.ir",
-            "server_port": 14207,
-            "uuid": "3267c690-ebc5-477b-a125-ce747a25c0ac",
-            "flow": "",
-            "packet_encoding": "xudp"
+            "server": "drink.qirvud.ir",
+            "server_port": 8080,
+            "uuid": "5565d325-4c89-4854-6002-c1f9f7141149",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "tgju.org",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "VWvCT973Kwpyvyv1Lt0OvobOQOl6I3QAPRHx4xheSis",
+                    "short_id": "9aedd2b94769"
+                }
+            }
+        },
+        {
+            "tag": "🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 50",
+            "type": "vless",
+            "server": "0dbe20t.pl9.pellwick.top",
+            "server_port": 443,
+            "uuid": "cd4d6821-8096-4f63-b853-9e587d72dadc",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "0dbe20t.pl9.pellwick.top",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "firefox"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "NZUxn8OHbUou4yBh1fE0XN1F2n6qjxYRh0P1AvUtDhM",
+                    "short_id": "a0b179dd8354b7b2"
+                }
+            }
         }
     ],
     "route": {
