@@ -89,10 +89,10 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 50",
-                "🇷🇺 RU | 🟢 | vless | @NamiraConfigs | 51",
-                "🇧🇪 BE | 🟢 | vless | @NamiraConfigs | 52",
-                "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 53"
+                "🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 48",
+                "🇷🇺 RU | 🟢 | vless | @NamiraConfigs | 49",
+                "🇧🇪 BE | 🟢 | vless | @NamiraConfigs | 50",
+                "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 51"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -100,10 +100,10 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 50",
-                "🇷🇺 RU | 🟢 | vless | @NamiraConfigs | 51",
-                "🇧🇪 BE | 🟢 | vless | @NamiraConfigs | 52",
-                "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 53"
+                "🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 48",
+                "🇷🇺 RU | 🟢 | vless | @NamiraConfigs | 49",
+                "🇧🇪 BE | 🟢 | vless | @NamiraConfigs | 50",
+                "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 51"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -115,7 +115,7 @@
             "type": "direct"
         },
         {
-            "tag": "🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 50",
+            "tag": "🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 48",
             "type": "vless",
             "server": "82.24.154.10",
             "server_port": 443,
@@ -138,7 +138,7 @@
             }
         },
         {
-            "tag": "🇷🇺 RU | 🟢 | vless | @NamiraConfigs | 51",
+            "tag": "🇷🇺 RU | 🟢 | vless | @NamiraConfigs | 49",
             "type": "vless",
             "server": "130.193.35.57",
             "server_port": 9098,
@@ -161,7 +161,7 @@
             }
         },
         {
-            "tag": "🇧🇪 BE | 🟢 | vless | @NamiraConfigs | 52",
+            "tag": "🇧🇪 BE | 🟢 | vless | @NamiraConfigs | 50",
             "type": "vless",
             "server": "82.152.192.58",
             "server_port": 52014,
@@ -184,7 +184,7 @@
             }
         },
         {
-            "tag": "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 53",
+            "tag": "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 51",
             "type": "vless",
             "server": "199.195.198.44",
             "server_port": 443,
