@@ -23,7 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 49","type":"trojan","server":"panel.jeprost.ir","port":2097,"password":"b58fd30b9687414ab19add2c9fe548c9","skip-cert-verify":false}
+  - {"name":"🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 49","type":"trojan","server":"panel.jeprost.ir","port":2097,"password":"cfb74f9becd54d4782e21dfe7c02b320","skip-cert-verify":false}
 
 proxy-groups:
   - name: 🚀 Proxy
