@@ -89,7 +89,8 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇸🇮 SI | 🟢 | vless | @NamiraConfigs | 46"
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 46",
+                "🇸🇮 SI | 🟢 | vless | @NamiraConfigs | 50"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -97,7 +98,8 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇸🇮 SI | 🟢 | vless | @NamiraConfigs | 46"
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 46",
+                "🇸🇮 SI | 🟢 | vless | @NamiraConfigs | 50"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -109,7 +111,30 @@
             "type": "direct"
         },
         {
-            "tag": "🇸🇮 SI | 🟢 | vless | @NamiraConfigs | 46",
+            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 46",
+            "type": "vless",
+            "server": "gn.zweshop.ir",
+            "server_port": 443,
+            "uuid": "16c47fbd-bd28-49d8-9289-213050ed39f5",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "tgju.org",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "firefox"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "E5hpT3rlTIuWVGcgA6_UDrv3q6G4BGHtI8xe-oXPV0A",
+                    "short_id": "e254ee3a57dfab7d"
+                }
+            }
+        },
+        {
+            "tag": "🇸🇮 SI | 🟢 | vless | @NamiraConfigs | 50",
             "type": "vless",
             "server": "0000000-27788888888-266-----------1---------1.kafsh-topakin.ir",
             "server_port": 2082,

@@ -89,11 +89,11 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 45",
-                "🇺🇦 UA | 🟢 | vless | @NamiraConfigs | 48",
-                "🇺🇦 UA | 🟢 | vless | @NamiraConfigs | 49",
-                "🇸🇮 SI | 🟢 | vless | @NamiraConfigs | 46",
-                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 47"
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 46",
+                "🇩🇪 DE | 🔴 | vless | @NamiraConfigs | 48",
+                "🇸🇮 SI | 🟢 | vless | @NamiraConfigs | 50",
+                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 47",
+                "🇧🇪 BE | 🟢 | vless | @NamiraConfigs | 49"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -101,11 +101,11 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 45",
-                "🇺🇦 UA | 🟢 | vless | @NamiraConfigs | 48",
-                "🇺🇦 UA | 🟢 | vless | @NamiraConfigs | 49",
-                "🇸🇮 SI | 🟢 | vless | @NamiraConfigs | 46",
-                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 47"
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 46",
+                "🇩🇪 DE | 🔴 | vless | @NamiraConfigs | 48",
+                "🇸🇮 SI | 🟢 | vless | @NamiraConfigs | 50",
+                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 47",
+                "🇧🇪 BE | 🟢 | vless | @NamiraConfigs | 49"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -117,39 +117,16 @@
             "type": "direct"
         },
         {
-            "tag": "🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 45",
+            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 46",
             "type": "vless",
-            "server": "81.22.36.7",
-            "server_port": 52014,
-            "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+            "server": "gn.zweshop.ir",
+            "server_port": 443,
+            "uuid": "16c47fbd-bd28-49d8-9289-213050ed39f5",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "cloudflare.com",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-                    "short_id": "d4b7e8c1a9f2b3e5"
-                }
-            }
-        },
-        {
-            "tag": "🇺🇦 UA | 🟢 | vless | @NamiraConfigs | 48",
-            "type": "vless",
-            "server": "185.164.175.52",
-            "server_port": 52014,
-            "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "cloudflare.com",
+                "server_name": "tgju.org",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -157,36 +134,22 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-                    "short_id": "d4b7e8c1a9f2b3e5"
+                    "public_key": "E5hpT3rlTIuWVGcgA6_UDrv3q6G4BGHtI8xe-oXPV0A",
+                    "short_id": "e254ee3a57dfab7d"
                 }
             }
         },
         {
-            "tag": "🇺🇦 UA | 🟢 | vless | @NamiraConfigs | 49",
+            "tag": "🇩🇪 DE | 🔴 | vless | @NamiraConfigs | 48",
             "type": "vless",
-            "server": "185.164.175.115",
-            "server_port": 52014,
-            "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "cloudflare.com",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-                    "short_id": "d4b7e8c1a9f2b3e5"
-                }
-            }
+            "server": "ger5-web.onlineblog.ir",
+            "server_port": 40018,
+            "uuid": "9d2a0f2e-f021-47da-b5ed-f64ad241c06f",
+            "flow": "",
+            "packet_encoding": "xudp"
         },
         {
-            "tag": "🇸🇮 SI | 🟢 | vless | @NamiraConfigs | 46",
+            "tag": "🇸🇮 SI | 🟢 | vless | @NamiraConfigs | 50",
             "type": "vless",
             "server": "0000000-27788888888-266-----------1---------1.kafsh-topakin.ir",
             "server_port": 2082,
@@ -211,25 +174,46 @@
         {
             "tag": "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 47",
             "type": "vless",
-            "server": "saas.sin.fan",
-            "server_port": 443,
-            "uuid": "5d7b401c-78fa-4254-872e-6d42bf7e75ec",
-            "flow": "",
+            "server": "147.90.31.25",
+            "server_port": 52014,
+            "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+            "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "vp22.1145678.xyz",
+                "server_name": "cloudflare.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "chrome"
+                    "fingerprint": "random"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+                    "short_id": "d4b7e8c1a9f2b3e5"
                 }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/m/club/seasons",
-                "headers": {
-                    "Host": "vp22.1145678.xyz"
+            }
+        },
+        {
+            "tag": "🇧🇪 BE | 🟢 | vless | @NamiraConfigs | 49",
+            "type": "vless",
+            "server": "82.153.62.25",
+            "server_port": 52014,
+            "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "cloudflare.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "random"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+                    "short_id": "d4b7e8c1a9f2b3e5"
                 }
             }
         }
