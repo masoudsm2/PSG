@@ -89,9 +89,8 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 47",
-                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49",
-                "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 50"
+                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 50",
+                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 52"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -99,9 +98,8 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 47",
-                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49",
-                "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 50"
+                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 50",
+                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 52"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -113,32 +111,7 @@
             "type": "direct"
         },
         {
-            "tag": "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 47",
-            "type": "vless",
-            "server": "saas.sin.fan",
-            "server_port": 443,
-            "uuid": "5d7b401c-78fa-4254-872e-6d42bf7e75ec",
-            "flow": "",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "vp19.1145678.xyz",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/",
-                "headers": {
-                    "Host": "vp19.1145678.xyz"
-                }
-            }
-        },
-        {
-            "tag": "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49",
+            "tag": "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 50",
             "type": "vless",
             "server": "saas.sin.fan",
             "server_port": 2096,
@@ -156,32 +129,34 @@
             },
             "transport": {
                 "type": "ws",
-                "path": "/index/contentfp=chrome",
+                "path": "/",
                 "headers": {
                     "Host": "vp13.1145678.xyz"
                 }
             }
         },
         {
-            "tag": "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 50",
+            "tag": "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 52",
             "type": "vless",
-            "server": "foriran.captain-na.com",
-            "server_port": 49448,
-            "uuid": "0aee6f21-b9cc-47e4-a447-c83d0976d57c",
-            "flow": "xtls-rprx-vision",
+            "server": "saas.sin.fan",
+            "server_port": 2087,
+            "uuid": "5d7b401c-78fa-4254-872e-6d42bf7e75ec",
+            "flow": "",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "www.cloudflare.com",
+                "server_name": "vp2.1145678.xyz",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
                     "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "NfFW9fJiDRgE8y9wzlkW1YiSu8zc-cG6h04o6UBdUkY",
-                    "short_id": "896ca4"
+                }
+            },
+            "transport": {
+                "type": "ws",
+                "path": "/out",
+                "headers": {
+                    "Host": "vp2.1145678.xyz"
                 }
             }
         }

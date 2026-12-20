@@ -89,7 +89,7 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇺🇦 UA | 🟢 | vless | @NamiraConfigs | 50"
+                "❔ XX | 🟢 | vless | @NamiraConfigs | 52"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -97,7 +97,7 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇺🇦 UA | 🟢 | vless | @NamiraConfigs | 50"
+                "❔ XX | 🟢 | vless | @NamiraConfigs | 52"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -109,25 +109,27 @@
             "type": "direct"
         },
         {
-            "tag": "🇺🇦 UA | 🟢 | vless | @NamiraConfigs | 50",
+            "tag": "❔ XX | 🟢 | vless | @NamiraConfigs | 52",
             "type": "vless",
-            "server": "leviko-ua6265.shopingggg.ir",
-            "server_port": 52014,
-            "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-            "flow": "xtls-rprx-vision",
+            "server": "saas.sin.fan",
+            "server_port": 2087,
+            "uuid": "5d7b401c-78fa-4254-872e-6d42bf7e75ec",
+            "flow": "",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "cloudflare.com",
+                "server_name": "vp2.1145678.xyz",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "random"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-                    "short_id": "d4b7e8c1a9f2b3e5"
+                    "fingerprint": "chrome"
+                }
+            },
+            "transport": {
+                "type": "ws",
+                "path": "/out",
+                "headers": {
+                    "Host": "vp2.1145678.xyz"
                 }
             }
         }
