@@ -89,8 +89,8 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 47",
-                "🇧🇪 BE | 🟢 | vless | @NamiraConfigs | 49"
+                "🇧🇬 BG | 🟢 | vless | @NamiraConfigs | 47",
+                "❔ XX | 🟢 | vless | @NamiraConfigs | 49"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -98,8 +98,8 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 47",
-                "🇧🇪 BE | 🟢 | vless | @NamiraConfigs | 49"
+                "🇧🇬 BG | 🟢 | vless | @NamiraConfigs | 47",
+                "❔ XX | 🟢 | vless | @NamiraConfigs | 49"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -111,32 +111,32 @@
             "type": "direct"
         },
         {
-            "tag": "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 47",
+            "tag": "🇧🇬 BG | 🟢 | vless | @NamiraConfigs | 47",
             "type": "vless",
-            "server": "147.90.31.25",
-            "server_port": 52014,
-            "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+            "server": "195.123.227.30",
+            "server_port": 4443,
+            "uuid": "729fb096-fbee-11f1-8229-2b51a9fc0fbf",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "cloudflare.com",
+                "server_name": "www.chatgpt.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "random"
+                    "fingerprint": "chrome"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-                    "short_id": "d4b7e8c1a9f2b3e5"
+                    "public_key": "RUEbF1_5M5q5FOruXFAS30LXXsVYijYCrZnvLksTRyo",
+                    "short_id": "c12684306c7cd4ec"
                 }
             }
         },
         {
-            "tag": "🇧🇪 BE | 🟢 | vless | @NamiraConfigs | 49",
+            "tag": "❔ XX | 🟢 | vless | @NamiraConfigs | 49",
             "type": "vless",
-            "server": "82.153.62.25",
+            "server": "87.229.35.16",
             "server_port": 52014,
             "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
             "flow": "xtls-rprx-vision",
