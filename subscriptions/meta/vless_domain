@@ -23,9 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48","type":"vless","server":"afshin.daltoonserver.ir","port":330,"uuid":"0955a373-6858-40b9-bfe3-ad70580de553","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"updates.cdn-apple.com","reality-opts":{"public-key":"x8U_rnyU2FP0EmB7YJ7tbpJOT5JF1f0L6pPUbTnFljg","short-id":"45"}}
-  - {"name":"🇫🇮 FI | 🔴 | vless | @NamiraConfigs | 50","type":"vless","server":"mds11.PRinT88.iR","port":80,"uuid":"9894d082-08ec-4689-a0ad-4922dfc82d49","tls":false,"network":"tcp","client-fingerprint":"chrome","udp":true}
-  - {"name":"❔ XX | 🟢 | vless | @NamiraConfigs | 51","type":"vless","server":"panel.jeprost.ir","port":2083,"uuid":"6dd7b6ac-7c58-4435-8dd1-41d6e18680bb","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.samsung.com","reality-opts":{"public-key":"llKlcNb9vVsBclt6U2Q9hhTln9jYZGuqW9-fM3s7yX8","short-id":"c1"}}
+  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50","type":"vless","server":"r4rer3.iddns.ir","port":2087,"uuid":"92a188aa-2e86-4557-bd30-b2079a70f824","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"r4rer3.iddns.ir"}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -39,9 +37,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48'
-      - '🇫🇮 FI | 🔴 | vless | @NamiraConfigs | 50'
-      - '❔ XX | 🟢 | vless | @NamiraConfigs | 51'
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50'
 
   - name: 🌍 Global Media
     type: select
