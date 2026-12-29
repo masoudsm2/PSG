@@ -89,7 +89,7 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇺🇸 US | 🟢 | trojan | @NamiraConfigs | 51"
+                "🇺🇸 US | 🔴 | trojan | @NamiraConfigs | 52"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -97,7 +97,7 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇺🇸 US | 🟢 | trojan | @NamiraConfigs | 51"
+                "🇺🇸 US | 🔴 | trojan | @NamiraConfigs | 52"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -109,14 +109,14 @@
             "type": "direct"
         },
         {
-            "tag": "🇺🇸 US | 🟢 | trojan | @NamiraConfigs | 51",
+            "tag": "🇺🇸 US | 🔴 | trojan | @NamiraConfigs | 52",
             "type": "trojan",
-            "server": "104.18.43.174",
+            "server": "104.26.5.57",
             "server_port": 443,
-            "password": "xhl549341",
+            "password": "bpb-trojan",
             "tls": {
                 "enabled": true,
-                "server_name": "tro.baiyi.cloudns.org",
+                "server_name": "kargar001.pages.dev",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -125,9 +125,9 @@
             },
             "transport": {
                 "type": "ws",
-                "path": "/",
+                "path": "/tr",
                 "headers": {
-                    "Host": "tro.baiyi.cloudns.org"
+                    "Host": "kargar001.pages.dev"
                 }
             }
         }
