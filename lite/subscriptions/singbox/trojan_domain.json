@@ -89,7 +89,7 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "❔ XX | 🟢 | trojan | @NamiraConfigs | 51"
+                "❔ XX | 🟢 | trojan | @NamiraConfigs | 52"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -97,7 +97,7 @@
         {
             "interval": "10m",
             "outbounds": [
-                "❔ XX | 🟢 | trojan | @NamiraConfigs | 51"
+                "❔ XX | 🟢 | trojan | @NamiraConfigs | 52"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -109,14 +109,14 @@
             "type": "direct"
         },
         {
-            "tag": "❔ XX | 🟢 | trojan | @NamiraConfigs | 51",
+            "tag": "❔ XX | 🟢 | trojan | @NamiraConfigs | 52",
             "type": "trojan",
-            "server": "knz9lvezu0ds.mooiieenn.workers.dev",
+            "server": "http.dev",
             "server_port": 443,
-            "password": "50414e45-4c5f-5a45-5553-0bc3065943fb",
+            "password": "01bb2e90-b0a3-8fea-2e5e-111cea1e3e7a",
             "tls": {
                 "enabled": true,
-                "server_name": "knz9lvezu0ds.mooiieenn.workers.dev",
+                "server_name": "d1.charlie4871.workers.dev",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -125,9 +125,9 @@
             },
             "transport": {
                 "type": "ws",
-                "path": "/stream/PANEL_ZEUS/0bc3065943fb",
+                "path": "/eyJqdW5rIjoiU1lRWEQyblRrSGUiLCJwcm90b2NvbCI6InRyIiwibW9kZSI6InByb3h5aXAiLCJwYW5lbElQcyI6W10sInJlbGF5SWR4Ijo0fQ==",
                 "headers": {
-                    "Host": "knz9lvezu0ds.mooiieenn.workers.dev"
+                    "Host": "d1.charlie4871.workers.dev"
                 }
             }
         }

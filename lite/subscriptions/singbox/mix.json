@@ -89,7 +89,7 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "❔ XX | 🟢 | vless | @NamiraConfigs | 51"
+                "❔ XX | 🟢 | trojan | @NamiraConfigs | 52"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -97,7 +97,7 @@
         {
             "interval": "10m",
             "outbounds": [
-                "❔ XX | 🟢 | vless | @NamiraConfigs | 51"
+                "❔ XX | 🟢 | trojan | @NamiraConfigs | 52"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -109,25 +109,25 @@
             "type": "direct"
         },
         {
-            "tag": "❔ XX | 🟢 | vless | @NamiraConfigs | 51",
-            "type": "vless",
-            "server": "edge.arashdarbedar.ir",
+            "tag": "❔ XX | 🟢 | trojan | @NamiraConfigs | 52",
+            "type": "trojan",
+            "server": "http.dev",
             "server_port": 443,
-            "uuid": "f31be4f5-9ecd-4dc2-878a-6bbb37b755f4",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
+            "password": "01bb2e90-b0a3-8fea-2e5e-111cea1e3e7a",
             "tls": {
                 "enabled": true,
-                "server_name": "www.cloudflare.com",
+                "server_name": "d1.charlie4871.workers.dev",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
                     "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "OnofU9Za_jTie9KUW1KwOL_foZm2V_-0Y2cbv0JIzSI",
-                    "short_id": "d307b2"
+                }
+            },
+            "transport": {
+                "type": "ws",
+                "path": "/eyJqdW5rIjoiU1lRWEQyblRrSGUiLCJwcm90b2NvbCI6InRyIiwibW9kZSI6InByb3h5aXAiLCJwYW5lbElQcyI6W10sInJlbGF5SWR4Ijo0fQ==",
+                "headers": {
+                    "Host": "d1.charlie4871.workers.dev"
                 }
             }
         }

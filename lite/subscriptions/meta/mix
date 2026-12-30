@@ -23,7 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"❔ XX | 🟢 | vless | @NamiraConfigs | 51","type":"vless","server":"edge.arashdarbedar.ir","port":443,"uuid":"f31be4f5-9ecd-4dc2-878a-6bbb37b755f4","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.cloudflare.com","reality-opts":{"public-key":"OnofU9Za_jTie9KUW1KwOL_foZm2V_-0Y2cbv0JIzSI","short-id":"d307b2"}}
+  - {"name":"❔ XX | 🟢 | trojan | @NamiraConfigs | 52","type":"trojan","server":"http.dev","port":443,"password":"01bb2e90-b0a3-8fea-2e5e-111cea1e3e7a","skip-cert-verify":false}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +37,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '❔ XX | 🟢 | vless | @NamiraConfigs | 51'
+      - '❔ XX | 🟢 | trojan | @NamiraConfigs | 52'
 
   - name: 🌍 Global Media
     type: select
