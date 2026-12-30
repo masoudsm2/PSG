@@ -89,7 +89,7 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "❔ XX | 🔴 | vless | @NamiraConfigs | 50"
+                "❔ XX | 🟢 | vless | @NamiraConfigs | 51"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -97,7 +97,7 @@
         {
             "interval": "10m",
             "outbounds": [
-                "❔ XX | 🔴 | vless | @NamiraConfigs | 50"
+                "❔ XX | 🟢 | vless | @NamiraConfigs | 51"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -109,13 +109,27 @@
             "type": "direct"
         },
         {
-            "tag": "❔ XX | 🔴 | vless | @NamiraConfigs | 50",
+            "tag": "❔ XX | 🟢 | vless | @NamiraConfigs | 51",
             "type": "vless",
-            "server": "tr.subscriptionservice.ir",
-            "server_port": 8443,
-            "uuid": "1f34b473-d499-486b-ab48-a8eb31c9b03f",
-            "flow": "",
-            "packet_encoding": "xudp"
+            "server": "edge.arashdarbedar.ir",
+            "server_port": 443,
+            "uuid": "f31be4f5-9ecd-4dc2-878a-6bbb37b755f4",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "www.cloudflare.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "OnofU9Za_jTie9KUW1KwOL_foZm2V_-0Y2cbv0JIzSI",
+                    "short_id": "d307b2"
+                }
+            }
         }
     ],
     "route": {
