@@ -23,8 +23,8 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"❔ XX | 🟢 | vless | @NamiraConfigs | 46","type":"vless","server":"leviko-fr6066.shopingggg.ir","port":52014,"uuid":"652c1a22-1b2a-42f0-8b01-16de5ca99da3","tls":true,"network":"tcp","client-fingerprint":null,"udp":true,"servername":"cloudflare.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s","short-id":"d4b7e8c1a9f2b3e5"}}
-  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50","type":"vless","server":"voucherportal.cleanfoodshop.org","port":443,"uuid":"adbd32cd-5086-413b-bb93-66b01ac33f7c","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"voucherportal.cleanfoodshop.org","ws-opts":{"path":"/media/ws/","headers":{"Host":"voucherportal.cleanfoodshop.org"}}}
+  - {"name":"🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49","type":"vless","server":"ZELVOX.up.railway.app","port":443,"uuid":"288ef73b-3490-487a-a59a-f872908bde96","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"jinx-production-96436bcd.up.railway.app","ws-opts":{"path":"/stream/289e698e-ba46-42e9-a8e2-4e06490368d2?ed=2560","headers":{"Host":"jinx-production-96436bcd.up.railway.app"}}}
+  - {"name":"🇹🇷 TR | 🔴 | vless | @NamiraConfigs | 50","type":"vless","server":"tr.subscriptionservice.ir","port":8443,"uuid":"1f34b473-d499-486b-ab48-a8eb31c9b03f","tls":false,"network":"tcp","client-fingerprint":"chrome","udp":true}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -38,8 +38,8 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '❔ XX | 🟢 | vless | @NamiraConfigs | 46'
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50'
+      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇹🇷 TR | 🔴 | vless | @NamiraConfigs | 50'
 
   - name: 🌍 Global Media
     type: select

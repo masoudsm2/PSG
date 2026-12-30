@@ -89,11 +89,11 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "❔ XX | 🟢 | vless | @NamiraConfigs | 46",
-                "❔ XX | 🟢 | vless | @NamiraConfigs | 47",
+                "🇺🇦 UA | 🟢 | vless | @NamiraConfigs | 46",
+                "🇪🇸 ES | 🟢 | vless | @NamiraConfigs | 47",
                 "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 48",
                 "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49",
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50"
+                "🇹🇷 TR | 🔴 | vless | @NamiraConfigs | 50"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -101,11 +101,11 @@
         {
             "interval": "10m",
             "outbounds": [
-                "❔ XX | 🟢 | vless | @NamiraConfigs | 46",
-                "❔ XX | 🟢 | vless | @NamiraConfigs | 47",
+                "🇺🇦 UA | 🟢 | vless | @NamiraConfigs | 46",
+                "🇪🇸 ES | 🟢 | vless | @NamiraConfigs | 47",
                 "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 48",
                 "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49",
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50"
+                "🇹🇷 TR | 🔴 | vless | @NamiraConfigs | 50"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -117,32 +117,9 @@
             "type": "direct"
         },
         {
-            "tag": "❔ XX | 🟢 | vless | @NamiraConfigs | 46",
+            "tag": "🇺🇦 UA | 🟢 | vless | @NamiraConfigs | 46",
             "type": "vless",
-            "server": "leviko-fr6066.shopingggg.ir",
-            "server_port": 52014,
-            "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "cloudflare.com",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": null
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-                    "short_id": "d4b7e8c1a9f2b3e5"
-                }
-            }
-        },
-        {
-            "tag": "❔ XX | 🟢 | vless | @NamiraConfigs | 47",
-            "type": "vless",
-            "server": "leviko-it2833.shopingggg.ir",
+            "server": "185.164.175.152",
             "server_port": 52014,
             "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
             "flow": "xtls-rprx-vision",
@@ -163,9 +140,32 @@
             }
         },
         {
+            "tag": "🇪🇸 ES | 🟢 | vless | @NamiraConfigs | 47",
+            "type": "vless",
+            "server": "80.174.120.16",
+            "server_port": 52014,
+            "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "cloudflare.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": null
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+                    "short_id": "d4b7e8c1a9f2b3e5"
+                }
+            }
+        },
+        {
             "tag": "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 48",
             "type": "vless",
-            "server": "151.247.78.61",
+            "server": "151.247.88.25",
             "server_port": 52014,
             "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
             "flow": "xtls-rprx-vision",
@@ -188,37 +188,14 @@
         {
             "tag": "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49",
             "type": "vless",
-            "server": "151.247.78.79",
-            "server_port": 52014,
-            "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "cloudflare.com",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "random"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-                    "short_id": "d4b7e8c1a9f2b3e5"
-                }
-            }
-        },
-        {
-            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50",
-            "type": "vless",
-            "server": "voucherportal.cleanfoodshop.org",
+            "server": "ZELVOX.up.railway.app",
             "server_port": 443,
-            "uuid": "adbd32cd-5086-413b-bb93-66b01ac33f7c",
+            "uuid": "288ef73b-3490-487a-a59a-f872908bde96",
             "flow": "",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "voucherportal.cleanfoodshop.org",
+                "server_name": "jinx-production-96436bcd.up.railway.app",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -227,11 +204,20 @@
             },
             "transport": {
                 "type": "ws",
-                "path": "/media/ws/",
+                "path": "/stream/289e698e-ba46-42e9-a8e2-4e06490368d2?ed=2560",
                 "headers": {
-                    "Host": "voucherportal.cleanfoodshop.org"
+                    "Host": "jinx-production-96436bcd.up.railway.app"
                 }
             }
+        },
+        {
+            "tag": "🇹🇷 TR | 🔴 | vless | @NamiraConfigs | 50",
+            "type": "vless",
+            "server": "tr.subscriptionservice.ir",
+            "server_port": 8443,
+            "uuid": "1f34b473-d499-486b-ab48-a8eb31c9b03f",
+            "flow": "",
+            "packet_encoding": "xudp"
         }
     ],
     "route": {

@@ -23,7 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"❔ XX | 🟢 | vless | @NamiraConfigs | 50","type":"vless","server":"voucherportal.cleanfoodshop.org","port":443,"uuid":"adbd32cd-5086-413b-bb93-66b01ac33f7c","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"voucherportal.cleanfoodshop.org","ws-opts":{"path":"/media/ws/","headers":{"Host":"voucherportal.cleanfoodshop.org"}}}
+  - {"name":"❔ XX | 🔴 | vless | @NamiraConfigs | 50","type":"vless","server":"tr.subscriptionservice.ir","port":8443,"uuid":"1f34b473-d499-486b-ab48-a8eb31c9b03f","tls":false,"network":"tcp","client-fingerprint":"chrome","udp":true}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +37,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '❔ XX | 🟢 | vless | @NamiraConfigs | 50'
+      - '❔ XX | 🔴 | vless | @NamiraConfigs | 50'
 
   - name: 🌍 Global Media
     type: select
