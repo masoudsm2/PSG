@@ -23,10 +23,8 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"🇺🇸 US | 🟢 | vless | @NamiraConfigs | 53","type":"vless","server":"151.247.88.88","port":52014,"uuid":"652c1a22-1b2a-42f0-8b01-16de5ca99da3","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"cloudflare.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s","short-id":"d4b7e8c1a9f2b3e5"}}
-  - {"name":"🇺🇸 US | 🟢 | vless | @NamiraConfigs | 54","type":"vless","server":"147.90.31.16","port":52014,"uuid":"652c1a22-1b2a-42f0-8b01-16de5ca99da3","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"cloudflare.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s","short-id":"d4b7e8c1a9f2b3e5"}}
-  - {"name":"🇨🇭 CH | 🟢 | vless | @NamiraConfigs | 55","type":"vless","server":"149.50.214.5","port":52014,"uuid":"652c1a22-1b2a-42f0-8b01-16de5ca99da3","tls":true,"network":"tcp","client-fingerprint":null,"udp":true,"servername":"cloudflare.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s","short-id":"d4b7e8c1a9f2b3e5"}}
-  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 56","type":"vless","server":"r4rer3.iddns.ir","port":2087,"uuid":"92a188aa-2e86-4557-bd30-b2079a70f824","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"r4rer3.iddns.ir"}
+  - {"name":"❔ XX | 🟢 | vless | @NamiraConfigs | 46","type":"vless","server":"leviko-fr6066.shopingggg.ir","port":52014,"uuid":"652c1a22-1b2a-42f0-8b01-16de5ca99da3","tls":true,"network":"tcp","client-fingerprint":null,"udp":true,"servername":"cloudflare.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s","short-id":"d4b7e8c1a9f2b3e5"}}
+  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50","type":"vless","server":"voucherportal.cleanfoodshop.org","port":443,"uuid":"adbd32cd-5086-413b-bb93-66b01ac33f7c","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"voucherportal.cleanfoodshop.org","ws-opts":{"path":"/media/ws/","headers":{"Host":"voucherportal.cleanfoodshop.org"}}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -40,10 +38,8 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 53'
-      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 54'
-      - '🇨🇭 CH | 🟢 | vless | @NamiraConfigs | 55'
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 56'
+      - '❔ XX | 🟢 | vless | @NamiraConfigs | 46'
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50'
 
   - name: 🌍 Global Media
     type: select
