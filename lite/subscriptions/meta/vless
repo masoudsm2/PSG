@@ -23,7 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"❔ XX | 🟢 | vless | @NamiraConfigs | 50","type":"vless","server":"2.26.188.103","port":443,"uuid":"676629d1-9460-438c-84e7-485d40e42d6f","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"2.26.188.103","flow":"xtls-rprx-vision","reality-opts":{"public-key":"OlfVge496oNJdgvlx_8kxCKKRx-qkw5zb_9hkGF9DRw","short-id":"df85dbaa77bc23f4"}}
+  - {"name":"❔ XX | 🟢 | vless | @NamiraConfigs | 50","type":"vless","server":"leviko-nl3087.shopingggg.ir","port":8443,"uuid":"5cddd303-5908-4838-b90f-edc5044ff969","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"nl20.zelviroi.org","flow":"xtls-rprx-vision","reality-opts":{"public-key":"ilbq6Njk7yI7eFVcESkLcZoO3XGoalnQpDXY1AjYekE","short-id":"d81829213f791f06"}}
 
 proxy-groups:
   - name: 🚀 Proxy
