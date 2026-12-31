@@ -89,7 +89,7 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "❔ XX | 🔴 | vless | @NamiraConfigs | 50"
+                "❔ XX | 🟢 | vless | @NamiraConfigs | 50"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -97,7 +97,7 @@
         {
             "interval": "10m",
             "outbounds": [
-                "❔ XX | 🔴 | vless | @NamiraConfigs | 50"
+                "❔ XX | 🟢 | vless | @NamiraConfigs | 50"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -109,20 +109,25 @@
             "type": "direct"
         },
         {
-            "tag": "❔ XX | 🔴 | vless | @NamiraConfigs | 50",
+            "tag": "❔ XX | 🟢 | vless | @NamiraConfigs | 50",
             "type": "vless",
-            "server": "powerbank.doccity.ir",
+            "server": "2.26.188.103",
             "server_port": 443,
-            "uuid": "af88bedf-98c9-4b67-a250-4b75160088b7",
+            "uuid": "676629d1-9460-438c-84e7-485d40e42d6f",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "powerbank.doccity.ir",
+                "server_name": "2.26.188.103",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "chrome"
+                    "fingerprint": "firefox"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "OlfVge496oNJdgvlx_8kxCKKRx-qkw5zb_9hkGF9DRw",
+                    "short_id": "df85dbaa77bc23f4"
                 }
             }
         }

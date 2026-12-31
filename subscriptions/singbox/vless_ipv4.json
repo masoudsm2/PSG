@@ -89,7 +89,8 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 47"
+                "🇬🇧 GB | 🟢 | vless | @NamiraConfigs | 49",
+                "🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 50"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -97,7 +98,8 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 47"
+                "🇬🇧 GB | 🟢 | vless | @NamiraConfigs | 49",
+                "🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 50"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -109,27 +111,48 @@
             "type": "direct"
         },
         {
-            "tag": "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 47",
+            "tag": "🇬🇧 GB | 🟢 | vless | @NamiraConfigs | 49",
             "type": "vless",
-            "server": "104.21.19.28",
+            "server": "57.128.159.177",
             "server_port": 443,
-            "uuid": "3e2bbfcd-a54e-469b-8f48-94b56e5a70a6",
-            "flow": "",
+            "uuid": "0574bf4a-8d71-4eb0-898c-e0505d2bcd06",
+            "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "msg-queue-149b8c-gw.monitor-hub-d73f45.workers.dev",
+                "server_name": "www.cloudflare.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
                     "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "ZxEUAHeyhwAY6Pd_mYrDmXvLLpIWYrDreKMRoEa6A3k",
+                    "short_id": "91caff7495c0"
                 }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/01b6fe8d1179dfdf?ed=2560",
-                "headers": {
-                    "Host": "msg-queue-149b8c-gw.monitor-hub-d73f45.workers.dev"
+            }
+        },
+        {
+            "tag": "🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 50",
+            "type": "vless",
+            "server": "2.26.188.103",
+            "server_port": 443,
+            "uuid": "676629d1-9460-438c-84e7-485d40e42d6f",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "2.26.188.103",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "firefox"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "OlfVge496oNJdgvlx_8kxCKKRx-qkw5zb_9hkGF9DRw",
+                    "short_id": "df85dbaa77bc23f4"
                 }
             }
         }
