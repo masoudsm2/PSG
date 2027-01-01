@@ -23,7 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"❔ XX | 🟢 | vless | @NamiraConfigs | 50","type":"vless","server":"188.114.99.137","port":2083,"uuid":"bd6c11e0-0233-4fb1-ba97-8d5f16d7155f","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"site.check-looks.space","ws-opts":{"path":"/?Telegram","headers":{"Host":"site.check-looks.space"}}}
+  - {"name":"❔ XX | 🟢 | vless | @NamiraConfigs | 50","type":"vless","server":"s.tu3pars.ir","port":42094,"uuid":"83915f41-d3ae-4ce3-b6be-314e2929e551","tls":true,"network":"xhttp","client-fingerprint":"chrome","udp":true,"servername":"www.goo.gl","reality-opts":{"public-key":"GqttiOGQoeAu67HpKMsQelc8lomE7YHJZN59rnUJIGM","short-id":"41bbaf93a5e9ee"}}
 
 proxy-groups:
   - name: 🚀 Proxy

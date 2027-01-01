@@ -89,8 +89,8 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇪🇸 ES | 🟢 | vless | @NamiraConfigs | 47",
-                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 50"
+                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 46",
+                "🇪🇸 ES | 🟢 | vless | @NamiraConfigs | 48"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -98,8 +98,8 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇪🇸 ES | 🟢 | vless | @NamiraConfigs | 47",
-                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 50"
+                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 46",
+                "🇪🇸 ES | 🟢 | vless | @NamiraConfigs | 48"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -111,7 +111,30 @@
             "type": "direct"
         },
         {
-            "tag": "🇪🇸 ES | 🟢 | vless | @NamiraConfigs | 47",
+            "tag": "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 46",
+            "type": "vless",
+            "server": "91.134.35.7",
+            "server_port": 52014,
+            "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "cloudflare.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "random"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+                    "short_id": "d4b7e8c1a9f2b3e5"
+                }
+            }
+        },
+        {
+            "tag": "🇪🇸 ES | 🟢 | vless | @NamiraConfigs | 48",
             "type": "vless",
             "server": "185.18.250.2",
             "server_port": 443,
@@ -132,31 +155,6 @@
                 "path": "/",
                 "headers": {
                     "Host": "185.18.250.2"
-                }
-            }
-        },
-        {
-            "tag": "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 50",
-            "type": "vless",
-            "server": "188.114.99.137",
-            "server_port": 2083,
-            "uuid": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
-            "flow": "",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "site.check-looks.space",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/?Telegram",
-                "headers": {
-                    "Host": "site.check-looks.space"
                 }
             }
         }
